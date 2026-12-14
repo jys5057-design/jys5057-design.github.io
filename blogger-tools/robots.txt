@@ -1,0 +1,10 @@
+# robots.txt — 90초 블로거툴 (사이트 전체 규칙은 상위 /robots.txt 를 따릅니다)
+
+User-agent: *
+Allow: /
+
+# Google AdSense 크롤러(광고 품질 확인)는 항상 허용
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://jys5057-design.github.io/sitemap.xml

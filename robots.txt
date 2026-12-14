@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jys5057-design.github.io/sitemap.xml

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>블로그 썸네일 만들기 · HTML 비교표 생성기 (무료) | 90초 블로거툴</title>
+<meta name="description" content="티스토리·네이버 블로그, X·스레드에 올릴 16:9·1:1 썸네일을 10초 만에 만들고 PNG·JPG로 내려받으세요. 엑셀·구글시트 표를 붙여넣으면 모바일에서도 안 깨지는 HTML 비교표가 됩니다. 회원가입·워터마크 없이 무료입니다.">
+<meta name="keywords" content="블로그 썸네일 만들기, 무료 썸네일 생성기, 16:9 썸네일, 티스토리 썸네일, 인스타 썸네일, HTML 표 생성기, 비교표 만들기, 티스토리 표 붙여넣기, 모바일 반응형 표, 블로그 이미지 만들기">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="90초 블로거툴">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://jys5057-design.github.io/blogger-tools/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23145ec7'/%3E%3Cpath d='M16 44V26m10 18V20m10 24V30m10 14V23' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="90초 블로거툴">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="블로그 썸네일 &amp; HTML 비교표 생성기 — 무료, 회원가입 없음">
+<meta property="og:description" content="16:9·1:1 썸네일을 10초 만에 만들고, 엑셀 표를 붙여넣어 모바일에서 안 깨지는 HTML 비교표를 만드세요. PNG·JPG 다운로드, 티스토리·워드프레스용 HTML 원클릭 복사.">
+<!-- og:image·twitter:image 는 절대 주소여야 SNS 카드에 이미지가 뜹니다. 실제 배포 주소를 사용합니다. -->
+<meta property="og:image" content="https://jys5057-design.github.io/blogger-tools/og-image.png">
+<meta property="og:image:alt" content="90초 블로거툴 — 블로그 썸네일 & HTML 비교표 생성기">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="블로그 썸네일 & HTML 비교표 생성기 (무료)">
+<meta name="twitter:description" content="16:9·1:1 썸네일 10초 제작, 엑셀 표 → 모바일 안전 HTML 비교표. 워터마크 없이 무료.">
+<meta name="twitter:image" content="https://jys5057-design.github.io/blogger-tools/og-image.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "90초 블로거툴 — 블로그 썸네일 & HTML 비교표 생성기",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Any (웹 브라우저)",
+  "inLanguage": "ko-KR",
+  "description": "16:9·1200×630·1:1 썸네일을 브라우저에서 만들고 PNG·JPG로 저장하며, 엑셀·구글시트 표를 붙여넣어 모바일에서도 깨지지 않는 인라인 스타일 HTML 비교표를 만드는 무료 웹 도구입니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "1200×675·1200×630·1080×1080 썸네일 제작",
+    "테마 프리셋 6종과 그라데이션·단색 배경",
+    "PNG·JPG 고화질 다운로드 (워터마크 없음)",
+    "엑셀·구글시트 TSV 붙여넣기로 비교표 생성",
+    "모바일 가로 스크롤이 적용된 인라인 스타일 HTML 복사"
+  ],
+  "isAccessibleForFree": true
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 18V9m5 9V5m5 13v-6m5 6V7"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>90초 블로거툴</strong>
+        <small>썸네일 · 비교표 생성기</small>
+      </span>
+    </a>
+    <div class="header-tools">
+      <button type="button" id="themeToggle" class="icon-btn" aria-pressed="false" title="라이트/다크 전환">
+        <span id="themeIcon" aria-hidden="true">◐</span><span class="sr-only">화면 테마 전환</span>
+      </button>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="도구 선택">
+    <div class="wrap tabs-inner">
+      <button type="button" role="tab" id="tab-1" class="tab is-on" aria-selected="true" aria-controls="panel-1" data-tab="1"><span class="tab-num">1</span>썸네일 생성기</button>
+      <button type="button" role="tab" id="tab-2" class="tab" aria-selected="false" aria-controls="panel-2" data-tab="2" tabindex="-1"><span class="tab-num">2</span>HTML 비교표</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="intro" id="intro">
+    <h1>블로그 썸네일 &amp; HTML 비교표 만들기</h1>
+    <p class="intro-lede">
+      티스토리·네이버 블로그, X·스레드에 올릴 <strong>16:9 썸네일</strong>과
+      모바일에서도 가로로 밀리지 않는 <strong>비교표</strong>를 로그인 없이 브라우저에서 바로 만듭니다.
+      만든 이미지에는 워터마크가 들어가지 않고, 표는 인라인 스타일 HTML로 복사해
+      티스토리·워드프레스에 그대로 붙여 넣을 수 있습니다.
+    </p>
+    <ul class="intro-cards">
+      <li><a href="#tab1" data-goto="1"><strong>① 10초 썸네일 생성기</strong><span>1200×675 · 1200×630 · 1080×1080, 테마 6종, PNG/JPG 저장</span></a></li>
+      <li><a href="#tab2" data-goto="2"><strong>② HTML 비교표 생성기</strong><span>엑셀 붙여넣기, 헤더 테마 4종, 강조 열, 원클릭 복사</span></a></li>
+    </ul>
+    <p class="intro-note">
+      기준: 2026년 12월 · 모든 처리는 내 브라우저 안에서만 · 회원가입·결제·워터마크 없음 · 입력한 문구는 서버로 전송되지 않습니다.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       [광고 슬롯 A · 상단] 애드센스 승인 후 아래 주석 자리에
+       광고 코드 <ins class="adsbygoogle" ...> 와 (adsbygoogle = window.adsbygoogle || []).push({}); 를 붙여넣으세요.
+       권장: 반응형 / 디스플레이 광고 1개.
+       ============================================================ -->
+  <div class="ad-slot" data-ad="top"><!-- 승인 후 애드센스 광고 코드를 이 안에 붙여넣으세요 --></div>
+
+  <!-- ================= 도구 1 ================= -->
+  <section class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+    <header class="panel-head">
+      <p class="eyebrow">무료 도구 1</p>
+      <h2>10초 블로그·SNS 썸네일 생성기</h2>
+      <p class="panel-lede">
+        비율과 테마를 고르고 문구만 바꾸면 미리보기가 바로 갱신됩니다.
+        1200×675 티스토리·유튜브 썸네일, 1200×630 OG·X 카드, 1080×1080 인스타·네이버 이미지를
+        같은 화면에서 만들고 PNG·JPG로 저장하세요.
+      </p>
+    </header>
+
+    <div class="tool-layout">
+      <form class="controls" id="formThumb" autocomplete="off">
+
+        <fieldset class="field-group">
+          <legend>① 비율과 크기</legend>
+          <div class="seg seg-ratio" role="group" aria-label="썸네일 비율">
+            <button type="button" class="seg-btn is-on" data-ratio="16x9" aria-pressed="true">
+              <strong>16:9</strong><small>1200×675 · 티스토리·유튜브</small>
+            </button>
+            <button type="button" class="seg-btn" data-ratio="og" aria-pressed="false">
+              <strong>1200×630</strong><small>OG · X · 스레드</small>
+            </button>
+            <button type="button" class="seg-btn" data-ratio="1x1" aria-pressed="false">
+              <strong>1:1</strong><small>1080×1080 · 인스타·네이버</small>
+            </button>
+          </div>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>② 테마 프리셋</legend>
+          <div class="preset-list" role="group" aria-label="테마 프리셋">
+            <button type="button" class="preset is-on" data-preset="navyGold" aria-pressed="true"><span class="sw sw-navyGold" aria-hidden="true"></span>딥네이비 골드</button>
+            <button type="button" class="preset" data-preset="modernWhite" aria-pressed="false"><span class="sw sw-modernWhite" aria-hidden="true"></span>모던 화이트</button>
+            <button type="button" class="preset" data-preset="emerald" aria-pressed="false"><span class="sw sw-emerald" aria-hidden="true"></span>에메랄드 경제</button>
+            <button type="button" class="preset" data-preset="cream" aria-pressed="false"><span class="sw sw-cream" aria-hidden="true"></span>크림 베이지</button>
+            <button type="button" class="preset" data-preset="darkRed" aria-pressed="false"><span class="sw sw-darkRed" aria-hidden="true"></span>다크 레드</button>
+            <button type="button" class="preset" data-preset="softBlue" aria-pressed="false"><span class="sw sw-softBlue" aria-hidden="true"></span>소프트 블루</button>
+          </div>
+          <div class="seg seg-mini" role="group" aria-label="배경 표현">
+            <button type="button" class="seg-btn is-on" data-bg="gradient" aria-pressed="true">그라데이션</button>
+            <button type="button" class="seg-btn" data-bg="solid" aria-pressed="false">단색</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>③ 들어갈 문구</legend>
+          <div class="field">
+            <label for="tbBadge">상단 뱃지 <span class="hint">(비우면 표시 안 함)</span></label>
+            <input id="tbBadge" type="text" maxlength="24" value="2026년 기준" placeholder="예: 무료 PDF · 3분 정리">
+          </div>
+          <div class="field">
+            <label for="tbTitle">메인 제목 <span class="hint">(2줄까지 크게 표시)</span></label>
+            <textarea id="tbTitle" rows="2" maxlength="80">미국주식 양도소득세
+연 250만 원 공제 계산법</textarea>
+            <p class="field-hint" id="titleHint">자동 줄바꿈: 폭에 맞춰 2줄로 나눕니다. 줄을 직접 바꾸려면 아래 ‘수동’을 고르세요.</p>
+          </div>
+          <div class="field">
+            <label for="tbSub">부제목 <span class="hint">(한 줄 권장)</span></label>
+            <input id="tbSub" type="text" maxlength="60" value="초과분 22% · 5월 신고" placeholder="예: 초과분 22% · 5월 신고">
+          </div>
+          <div class="field">
+            <label for="tbBrand">하단 브랜드명</label>
+            <input id="tbBrand" type="text" maxlength="28" value="90초 스피드경제" placeholder="예: 90초 스피드경제">
+          </div>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>④ 정렬과 줄바꿈</legend>
+          <div class="seg seg-mini" role="group" aria-label="텍스트 정렬">
+            <button type="button" class="seg-btn is-on" data-align="left" aria-pressed="true">왼쪽 정렬</button>
+            <button type="button" class="seg-btn" data-align="center" aria-pressed="false">가운데 정렬</button>
+          </div>
+          <div class="seg seg-mini" role="group" aria-label="제목 줄바꿈 방식">
+            <button type="button" class="seg-btn is-on" data-mode="auto" aria-pressed="true">자동 줄바꿈</button>
+            <button type="button" class="seg-btn" data-mode="manual" aria-pressed="false">수동 (엔터)</button>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="dlPng">PNG로 저장</button>
+          <button type="button" class="btn" id="dlJpg">JPG로 저장</button>
+          <button type="button" class="btn btn-ghost" id="fillSample">예시 문구</button>
+        </div>
+        <p class="field-hint">저장 파일명은 <code>thumbnail-1200x675-날짜.png</code> 형식입니다. 실제 크기 그대로 저장되며, 블로그에는 1,200px 폭이면 충분합니다.</p>
+      </form>
+
+      <div class="preview-panel">
+        <div class="canvas-shell">
+          <canvas id="thumbCanvas" width="1200" height="675" aria-label="썸네일 미리보기">이 브라우저는 캔버스를 지원하지 않습니다.</canvas>
+        </div>
+        <p class="preview-meta" id="thumbMeta">1200×675 · 미리보기는 화면 폭에 맞춰 줄어듭니다. 저장은 원본 크기로 됩니다.</p>
+        <noscript><p class="warn-box">썸네일을 만들려면 자바스크립트를 켜 주세요. 모든 작업은 브라우저 안에서 이뤄지고 서버로 전송되지 않습니다.</p></noscript>
+      </div>
+    </div>
+
+    <article class="explain">
+      <h3>블로그 썸네일이 클릭률을 바꾸는 이유</h3>
+      <p>검색 결과와 피드에서 독자가 가장 먼저 보는 것은 제목이 아니라 이미지입니다. 같은 글이라도 흰 배경에 작은 글씨만 있는 이미지보다, <strong>어두운 배경에 큰 제목 두 줄과 숫자 하나</strong>가 들어간 이미지가 눈에 먼저 들어옵니다. 특히 티스토리 홈이나 다음·네이버 뷰 영역처럼 카드가 격자로 늘어선 화면에서는 이미지의 색과 대비가 클릭을 가르는 경우가 많습니다.</p>
+      <p>썸네일에서 실제로 효과가 큰 요소는 세 가지입니다. 첫째, <strong>제목을 12자 안쪽으로 줄이는 것</strong>. 카드에서는 이미지가 300px 안팎으로 줄어들기 때문에, 긴 문장은 읽히지 않고 회색 덩어리처럼 보입니다. 둘째, <strong>배경과 글자의 명도 차이</strong>. 딥네이비 배경에 흰 글씨, 크림 배경에 진한 갈색 글씨처럼 차이가 확실해야 작은 화면에서도 읽힙니다. 셋째, <strong>매번 같은 위치의 브랜드명</strong>. 하단에 같은 브랜드명이 반복되면 그 자체가 시리즈처럼 인식됩니다.</p>
+      <p>이 도구가 이미지를 브라우저 안에서 직접 그리는 이유도 여기에 있습니다. 서버에 올려 변환하면 대기 시간이 생기고, 무료 서비스는 대개 워터마크나 해상도 제한이 붙습니다. 여기서는 캔버스에 원본 크기(1200×675 등)로 그린 뒤 그대로 저장하므로, 업로드한 이미지를 다시 확대할 필요가 없습니다.</p>
+
+      <h3>10초 안에 만드는 순서</h3>
+      <ol class="steps">
+        <li><strong>비율을 고릅니다.</strong> 티스토리 본문·유튜브는 16:9(1200×675), X·스레드 링크 카드는 1200×630, 인스타·네이버 블로그 대표 이미지는 1:1(1080×1080)이 안전합니다.</li>
+        <li><strong>테마를 고릅니다.</strong> 경제·세금 글에는 딥네이비 골드나 에메랄드, 생활·여행 글에는 크림 베이지나 소프트 블루가 잘 맞습니다. 밝은 테마는 글자가 진한 색으로 바뀌므로 흰 배경 글에도 어울립니다.</li>
+        <li><strong>뱃지·제목·부제목을 적습니다.</strong> 뱃지에는 “2026년 기준”, “3분 정리”, “무료 PDF”처럼 글의 성격을 한눈에 알려 주는 짧은 말을 넣습니다.</li>
+        <li><strong>미리보기에서 두 줄이 넘치지 않는지 확인합니다.</strong> 넘치면 글자를 줄이거나 제목을 짧게 고칩니다. 도구가 폭에 맞춰 크기를 자동으로 줄이고, 그래도 길면 끝을 말줄임표로 자릅니다.</li>
+        <li><strong>PNG 또는 JPG로 저장합니다.</strong> 글자가 많은 썸네일은 PNG가 또렷하고, 사진이 들어간 배경이라면 JPG가 파일이 가볍습니다.</li>
+      </ol>
+
+      <h3>블로그 유입을 늘리는 썸네일 팁</h3>
+      <ul class="tips">
+        <li><strong>제목은 12자, 부제목은 20자 안으로.</strong> 모바일 카드에서 실제로 읽히는 한계입니다. “미국주식 양도소득세”처럼 검색어를 앞에 두면 이미지와 제목이 같은 말을 하게 됩니다.</li>
+        <li><strong>숫자를 하나 넣습니다.</strong> “250만 원”, “22%”, “3가지”처럼 구체적인 숫자는 같은 줄의 다른 카드보다 시선을 오래 붙잡습니다.</li>
+        <li><strong>비율을 용도별로 나눕니다.</strong> 한 글에 16:9(본문 상단)와 1:1(대표 이미지)을 함께 만들면 티스토리·네이버·SNS에 각각 최적 크기로 올릴 수 있습니다.</li>
+        <li><strong>브랜드명은 항상 같은 자리에.</strong> 하단 왼쪽에 “90초 스피드경제”처럼 고정해 두면 다른 사람이 캡처해 공유해도 출처가 남습니다.</li>
+        <li><strong>파일명과 대체텍스트를 채웁니다.</strong> 이미지 파일명을 <code>2026-양도소득세-250만원-공제.png</code>처럼 내용으로 짓고, 본문에서는 주제어가 들어간 alt를 넣으면 이미지 검색 유입이 붙습니다.</li>
+        <li><strong>다크 모드에서도 확인합니다.</strong> 흰 배경 썸네일은 다크 모드 화면에서 테두리 없이 사라져 보일 수 있으니, 밝은 테마를 쓸 때는 뱃지나 하단 바 같은 요소로 경계를 만들어 두는 편이 좋습니다.</li>
+      </ul>
+
+      <h3>자주 묻는 질문</h3>
+      <details open>
+        <summary>Q. 티스토리에 올릴 때 권장 크기는 얼마인가요?</summary>
+        <p>본문 상단 이미지는 1200×675(16:9)를 권장합니다. 티스토리 Poster 같은 스킨은 본문 폭이 700~860px이라 1200px 이미지를 넣으면 자동으로 줄어들지만, 고해상도 화면(레티나)에서도 선명하게 보이려면 2배 폭이 필요합니다. 파일 크기는 200KB 안쪽이 로딩에 유리합니다. 이 도구는 원본 크기로 저장하므로, 저장한 이미지를 그대로 올리면 됩니다.</p>
+      </details>
+      <details>
+        <summary>Q. 썸네일 글자가 흐릿하게 보이는 이유는 무엇인가요?</summary>
+        <p>대부분 원본 해상도가 낮은 이미지를 늘려 쓴 경우입니다. 600px 폭 이미지를 1200px 자리에 넣으면 두 배로 늘어나면서 글자 가장자리가 뭉개집니다. 또 JPG로 저장할 때 품질을 낮추면 글자 주변에 지저분한 얼룩(링잉)이 생깁니다. 글자가 많은 썸네일은 PNG로 저장하고, 원본을 1200px 이상으로 만드는 것이 가장 확실합니다.</p>
+      </details>
+      <details>
+        <summary>Q. 인스타그램이나 스레드에도 쓸 수 있나요?</summary>
+        <p>네. 인스타그램 피드는 1:1(1080×1080)을 고르면 되고, 스레드·X에 링크를 공유할 때 뜨는 카드는 1200×630을 권장합니다. 같은 문구로 16:9와 1:1을 연달아 저장하면 한 글을 블로그·SNS에 각각 맞는 크기로 올릴 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>Q. 만든 이미지에 워터마크가 들어가나요? 상업적으로 써도 되나요?</summary>
+        <p>워터마크는 넣지 않습니다. 하단 브랜드명은 직접 입력한 문구이므로 비워도 됩니다. 만든 이미지는 본인 블로그·SNS·상세페이지에 자유롭게 쓸 수 있습니다. 다만 이미지에 사용한 글꼴은 브라우저·운영체제 기본 글꼴이라 별도 라이선스 문제가 없고, 로고나 사진을 따로 넣는 기능은 없습니다.</p>
+      </details>
+    </article>
+  </section>
+
+  <!-- ============================================================
+       [광고 슬롯 B · 중간] 도구 사이 반응형 광고 1개.
+       광고 코드는 승인 후 이 주석 자리에 붙여넣으면 됩니다.
+       ============================================================ -->
+  <div class="ad-slot" data-ad="mid"><!-- 승인 후 애드센스 광고 코드를 이 안에 붙여넣으세요 --></div>
+
+  <!-- ================= 도구 2 ================= -->
+  <section class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
+    <header class="panel-head">
+      <p class="eyebrow">무료 도구 2</p>
+      <h2>엑셀 붙여넣기로 끝내는 HTML 비교표 생성기</h2>
+      <p class="panel-lede">
+        엑셀·구글시트에서 표를 복사해 붙여넣으면 그대로 편집 표가 됩니다.
+        헤더 색과 강조 열을 고른 뒤 HTML을 복사하면, 티스토리·워드프레스 어디에 붙여도
+        모바일에서 가로 스크롤로 안전하게 넘어가는 표가 됩니다.
+      </p>
+    </header>
+
+    <div class="tool-layout tool-layout-table">
+      <div class="controls" id="tableControls">
+
+        <fieldset class="field-group">
+          <legend>① 엑셀·구글시트에서 붙여넣기</legend>
+          <label class="sr-only" for="pasteBox">붙여넣을 표 데이터</label>
+          <textarea id="pasteBox" rows="4" placeholder="엑셀이나 구글시트에서 셀 범위를 복사한 뒤 이 칸을 눌러 Ctrl+V (맥은 ⌘V)"></textarea>
+          <div class="actions actions-tight">
+            <button type="button" class="btn btn-primary" id="applyPaste">표에 적용</button>
+            <button type="button" class="btn btn-ghost" id="clearPaste">비우기</button>
+          </div>
+          <p class="field-hint">탭(TSV)과 쉼표(CSV)를 모두 읽습니다. 첫 줄은 자동으로 헤더가 되고, 칸 안의 줄바꿈은 표에서도 줄바꿈으로 유지됩니다.</p>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>② 표 편집 <span class="hint" id="gridSize">3열 × 5행</span></legend>
+          <div class="grid-toolbar" role="group" aria-label="행과 열 추가 삭제">
+            <button type="button" class="btn btn-small" id="addRow">행 +</button>
+            <button type="button" class="btn btn-small" id="delRow">마지막 행 −</button>
+            <button type="button" class="btn btn-small" id="addCol">열 +</button>
+            <button type="button" class="btn btn-small" id="delCol">마지막 열 −</button>
+          </div>
+          <div class="grid-scroll">
+            <div id="gridEditor" class="grid-editor" aria-label="표 편집기"></div>
+          </div>
+          <p class="field-hint">각 열 머리의 ×로 그 열을, 각 행 끝의 ×로 그 행을 지웁니다. 최소 2행(헤더 포함)·2열은 남습니다.</p>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>③ 디자인</legend>
+          <div class="theme-list" role="group" aria-label="헤더 색 테마">
+            <button type="button" class="theme-btn is-on" data-theme="navy" aria-pressed="true"><span class="dots" aria-hidden="true"><i style="background:#12305c"></i><i style="background:#2f6bd8"></i></span>딥네이비</button>
+            <button type="button" class="theme-btn" data-theme="emerald" aria-pressed="false"><span class="dots" aria-hidden="true"><i style="background:#0d6b52"></i><i style="background:#10b981"></i></span>에메랄드</button>
+            <button type="button" class="theme-btn" data-theme="charcoal" aria-pressed="false"><span class="dots" aria-hidden="true"><i style="background:#2b3444"></i><i style="background:#94a3b8"></i></span>차콜</button>
+            <button type="button" class="theme-btn" data-theme="clay" aria-pressed="false"><span class="dots" aria-hidden="true"><i style="background:#8a3b2a"></i><i style="background:#d97757"></i></span>테라코타</button>
+          </div>
+          <div class="field">
+            <label for="hlCol">강조할 열</label>
+            <select id="hlCol"><option value="-1">강조 없음</option></select>
+          </div>
+          <div class="field">
+            <label for="tblCaption">표 제목 <span class="hint">(선택, 표 위에 작게 표시)</span></label>
+            <input id="tblCaption" type="text" maxlength="60" placeholder="예: ISA·연금저축·일반 계좌 비교 (2026년)">
+          </div>
+          <label class="check"><input type="checkbox" id="optNumeric" checked> 숫자를 오른쪽 정렬</label>
+          <label class="check"><input type="checkbox" id="optZebra" checked> 한 줄씩 배경색 다르게</label>
+          <label class="check"><input type="checkbox" id="optFirstCol" checked> 첫 열을 진하게</label>
+        </fieldset>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="copyHtml">HTML 복사</button>
+          <button type="button" class="btn" id="copyMd">마크다운 복사</button>
+        </div>
+        <p class="tool-status" id="tableStatus" role="status" aria-live="polite"></p>
+
+        <details class="code-box">
+          <summary>생성된 HTML 코드 보기</summary>
+          <label class="sr-only" for="htmlOut">생성된 HTML</label>
+          <textarea id="htmlOut" rows="8" readonly spellcheck="false"></textarea>
+          <p class="field-hint">티스토리 글쓰기 화면에서 <strong>HTML</strong> 체크박스를 켠 뒤 붙여넣으세요. 기본(서식) 모드에 붙이면 코드가 글자로 보입니다.</p>
+        </details>
+      </div>
+
+      <div class="preview-panel">
+        <div class="preview-head">
+          <span class="preview-label">미리보기</span>
+          <div class="seg seg-mini" role="group" aria-label="미리보기 폭">
+            <button type="button" class="seg-btn is-on" data-view="mobile" aria-pressed="true">모바일 375px</button>
+            <button type="button" class="seg-btn" data-view="pc" aria-pressed="false">PC 넓게</button>
+          </div>
+        </div>
+        <div class="device is-mobile" id="tableDevice">
+          <div class="device-bar" aria-hidden="true"><span></span><span></span><span></span><em id="deviceLabel">375px</em></div>
+          <div class="device-body" id="tablePreview"></div>
+        </div>
+        <p class="preview-meta">복사되는 HTML과 화면에 보이는 표는 같은 코드입니다. 모바일에서 표가 넓으면 표만 가로로 밀리고 글자는 깨지지 않습니다.</p>
+      </div>
+    </div>
+
+    <article class="explain">
+      <h3>티스토리 표가 모바일에서 깨지는 이유</h3>
+      <p>티스토리나 워드프레스에서 표를 만들 때 가장 흔한 문제는 <strong>스킨 CSS와의 충돌</strong>입니다. 편집기에서 만든 표는 스킨의 <code>table { width:100% }</code>, <code>td { padding:0 }</code> 같은 규칙을 함께 받아 열 폭이 무너지거나, 스킨이 지정한 글꼴·색이 그대로 덮어씁니다. 여기에 모바일 화면 폭이 360~400px밖에 되지 않아 5열 표는 글자가 한 글자씩 세로로 쌓이는 일이 생깁니다.</p>
+      <p>이 도구가 만드는 HTML은 <strong>모든 서식을 태그 안에 직접(inline) 넣습니다</strong>. 클래스 이름을 쓰지 않기 때문에 스킨 CSS가 끼어들 여지가 적고, 표를 <code>overflow-x:auto</code> 래퍼로 감싸서 화면이 좁을 때는 표만 옆으로 밀립니다. 표의 최소 폭은 열 수에 맞춰 자동으로 계산되므로, 3열이면 좁은 폰에서도 글자가 뭉개지지 않고 5열이면 가로 스크롤이 생깁니다.</p>
+      <p>또 하나는 <strong>붙여넣기 단계</strong>입니다. 엑셀에서 표를 복사하면 탭으로 구분된 텍스트(TSV)가 클립보드에 들어갑니다. 이 도구는 탭과 쉼표를 모두 읽고, 큰따옴표로 감싼 칸 안의 탭·줄바꿈도 한 칸으로 처리합니다. 그래서 “가격” 칸에 “1,200원 (2개 이상)” 같은 문장이 들어가도 열이 밀리지 않습니다.</p>
+
+      <h3>엑셀에서 옮기는 순서</h3>
+      <ol class="steps">
+        <li><strong>엑셀·구글시트에서 셀 범위를 복사합니다.</strong> 첫 줄에 항목 이름(열 제목)을 두면 그 줄이 헤더가 됩니다.</li>
+        <li><strong>위 입력칸을 누르고 Ctrl+V(⌘V)를 누릅니다.</strong> 붙여넣는 즉시 표로 바뀌고, 적용되지 않으면 ‘표에 적용’ 버튼을 누르면 됩니다.</li>
+        <li><strong>필요한 칸을 고칩니다.</strong> 표 편집기에서 글자를 직접 수정하거나 행·열을 추가·삭제합니다.</li>
+        <li><strong>강조 열을 고릅니다.</strong> 비교표에서 추천하고 싶은 열 하나를 지정하면 헤더와 셀 배경이 함께 바뀝니다.</li>
+        <li><strong>‘HTML 복사’를 누르고 티스토리 HTML 모드에 붙여넣습니다.</strong> 워드프레스는 사용자 정의 HTML 블록이나 텍스트 모드에 붙입니다.</li>
+      </ol>
+
+      <h3>블로그 유입을 늘리는 비교표 활용법</h3>
+      <ul class="tips">
+        <li><strong>제목에 비교 대상을 그대로 씁니다.</strong> “ISA vs 연금저축 vs IRP”처럼 사람들이 검색하는 조합을 표 제목과 글 제목에 함께 넣으면, 검색 결과 스니펫과 본문이 같은 말을 하게 됩니다.</li>
+        <li><strong>표는 3~4개로 나눕니다.</strong> 한 표에 15행이 들어가면 모바일에서 읽기 어렵습니다. “세금”, “납입 한도”, “중도 인출”처럼 주제별로 나누면 체류 시간이 늘어납니다.</li>
+        <li><strong>표 아래에 한 줄 해설을 붙입니다.</strong> 표만 있고 설명이 없으면 검색엔진이 내용을 이해하기 어렵습니다. “결론적으로 3년 이상 묻을 돈이라면 연금저축이 유리합니다”처럼 표를 읽는 기준을 적어 주세요.</li>
+        <li><strong>강조 열은 하나만.</strong> 여러 열을 강조하면 어느 쪽도 강조되지 않습니다. 독자가 실제로 선택할 후보 하나만 색으로 표시합니다.</li>
+        <li><strong>숫자는 오른쪽 정렬합니다.</strong> 금액·비율이 오른쪽으로 맞춰지면 세로로 크기 비교가 쉬워집니다. 단위(원, %)가 섞여 있으면 단위를 열 제목에 적고 셀에는 숫자만 넣는 편이 깔끔합니다.</li>
+        <li><strong>표를 이미지로 만들지 않습니다.</strong> 이미지 표는 검색에 잡히지 않고, 모바일에서 확대해야 읽힙니다. HTML 표는 복사도 되고 검색에도 유리합니다.</li>
+      </ul>
+
+      <h3>자주 묻는 질문</h3>
+      <details open>
+        <summary>Q. 티스토리 HTML 모드에 그대로 붙여넣어도 되나요?</summary>
+        <p>네. 글쓰기 화면 오른쪽 위의 <strong>HTML</strong> 체크박스를 켜면 코드 편집 상태가 됩니다. 그 상태에서 붙여넣고 다시 체크를 풀면 표로 보입니다. 서식 모드(기본)에 붙여넣으면 태그가 글자로 그대로 보이니 주의하세요. 붙인 뒤 미리보기에서 모바일 화면을 한 번 확인하면 좋습니다.</p>
+      </details>
+      <details>
+        <summary>Q. 워드프레스에서는 어떻게 넣나요?</summary>
+        <p>블록 편집기에서 <strong>사용자 정의 HTML</strong> 블록을 추가하고 그 안에 붙여넣으면 됩니다. 클래식 편집기는 텍스트 모드에서 붙여넣습니다. 테마가 표 스타일을 강제로 덮어쓰는 경우에는 외모 → 사용자 정의 → 추가 CSS에 <code>.entry-content table { border-collapse: collapse; }</code> 정도만 넣어 주면 됩니다.</p>
+      </details>
+      <details>
+        <summary>Q. 모바일에서 표가 화면 밖으로 넘치면 어떻게 하나요?</summary>
+        <p>이 도구의 코드는 표를 <code>overflow-x:auto</code>로 감싸므로, 표가 넓으면 표 영역만 가로로 밀립니다. 페이지 전체가 옆으로 밀린다면 글 본문을 감싼 스킨 요소에 <code>overflow-x:hidden</code>이 걸려 있거나, 표 앞뒤에 고정 폭 요소가 있는 경우입니다. 그때는 표를 3~4열로 줄이거나, 셀 문장을 짧게 줄이는 편이 가장 확실합니다.</p>
+      </details>
+      <details>
+        <summary>Q. 표 디자인을 더 세밀하게 바꾸고 싶습니다.</summary>
+        <p>‘생성된 HTML 코드 보기’를 펼치면 인라인 스타일이 그대로 보입니다. 배경색(<code>background:</code>), 글자색(<code>color:</code>), 여백(<code>padding:</code>) 값을 원하는 색으로 바꿔 붙여넣으면 됩니다. 클래스가 아니라 인라인 스타일이라서, 다른 글에 붙여도 같은 모양이 유지됩니다.</p>
+      </details>
+    </article>
+  </section>
+
+  <!-- ============================================================
+       [광고 슬롯 C · 하단 콘텐츠 위] 필요할 때만 사용하세요.
+       본문 대비 광고 비중이 높으면 애드센스 정책 평가에 불리합니다.
+       ============================================================ -->
+  <div class="ad-slot" data-ad="mid2"><!-- 승인 후 애드센스 광고 코드를 이 안에 붙여넣으세요 --></div>
+
+  <section class="guide" aria-labelledby="guide-h">
+    <h2 id="guide-h">글 한 편을 30분에 끝내는 순서</h2>
+    <ol class="steps">
+      <li><strong>제목을 먼저 정합니다.</strong> 검색어가 들어간 제목을 정하고, 그 제목에서 썸네일에 넣을 12자만 남깁니다.</li>
+      <li><strong>썸네일을 만듭니다.</strong> 1번 탭에서 16:9로 본문 상단 이미지를, 1:1로 대표 이미지를 저장합니다. 같은 테마를 쓰면 글 목록이 시리즈처럼 보입니다.</li>
+      <li><strong>비교표를 만듭니다.</strong> 엑셀에 정리해 둔 표를 2번 탭에 붙여넣고, 강조 열 하나와 숫자 정렬을 적용한 뒤 HTML을 복사합니다.</li>
+      <li><strong>티스토리 HTML 모드에 붙이고 확인합니다.</strong> 모바일 미리보기에서 표가 가로로 밀리는지, 이미지가 잘리지 않는지 봅니다.</li>
+      <li><strong>이미지 파일명과 alt를 채웁니다.</strong> 파일명은 내용으로, alt에는 주제어를 넣습니다. 같은 글을 X·스레드에 공유할 때는 1200×630 카드 이미지를 함께 씁니다.</li>
+    </ol>
+    <p class="guide-note">
+      모든 이미지 생성과 표 변환은 브라우저 안에서만 이뤄지고, 입력한 문구가 서버로 전송되지 않습니다.
+      다시 열었을 때 이어서 작업할 수 있도록 마지막 입력값만 이 기기의 브라우저 저장소(localStorage)에 남깁니다.
+      원하지 않으면 브라우저의 사이트 데이터 삭제로 지울 수 있습니다.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       [광고 슬롯 D · 하단] 푸터 위 반응형 광고 1개.
+       ============================================================ -->
+  <div class="ad-slot" data-ad="bottom"><!-- 승인 후 애드센스 광고 코드를 이 안에 붙여넣으세요 --></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">
+      <strong>안내</strong><br>
+      이 사이트의 도구는 블로그·SNS 콘텐츠 제작을 돕는 무료 웹 유틸리티입니다.
+      만든 이미지와 표의 내용·저작권·게시 결과에 대한 책임은 사용자에게 있으며,
+      타인의 이미지나 상표를 무단으로 사용하지 않도록 주의하세요.
+      브라우저·운영체제에 따라 글꼴 모양과 저장 파일의 색이 조금 다르게 보일 수 있습니다.
+    </p>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../">90초 무료 도구방</a>
+      <span class="sep">·</span>
+      <a href="privacy.html">개인정보처리방침 및 광고 고지</a>
+      <span class="sep">·</span>
+      <a href="#intro">맨 위로</a>
+    </nav>
+    <p class="copyright">© 2026 90초 블로거툴 · 90초 스피드경제</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript>
+  <p style="max-width:720px;margin:24px auto;padding:16px;border:1px solid #d33;border-radius:12px;font-family:sans-serif">
+    썸네일과 표를 만들려면 자바스크립트를 켜 주세요. 도구는 서버 없이 브라우저에서 직접 동작합니다.
+  </p>
+</noscript>
+
+<script src="app.js" defer></script>
+</body>
+</html>
