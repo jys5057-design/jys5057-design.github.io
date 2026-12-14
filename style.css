@@ -93,7 +93,7 @@
   .steps li span{color:var(--ink-soft); font-size:.9rem}
 
   /* notice blocks */
-  .cards2{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .cards2{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); align-items:start}
   .note{padding:20px 22px; border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:12px; background:var(--bg-soft)}
   .note h3{margin:0 0 8px; font-size:.98rem}
   .note p{margin:0; font-size:.9rem; color:var(--ink-soft)}
