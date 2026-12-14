@@ -33,7 +33,7 @@
   .wrap{width:100%; max-width:1000px; margin-inline:auto; padding-inline:20px}
 
   /* header */
-  .site-header{position:sticky; top:0; z-index:20; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line-soft)}
+  .site-header{position:sticky; top:0; z-index:20; background:var(--bg); background:color-mix(in srgb, var(--bg) 88%, transparent); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line-soft)}
   .header-bar{display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:62px}
   .brand{display:flex; align-items:center; gap:10px; color:inherit; text-decoration:none}
   .brand:hover{text-decoration:none}
