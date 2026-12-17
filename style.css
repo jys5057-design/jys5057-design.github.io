@@ -151,3 +151,9 @@
 .legal table{width:100%; border-collapse:collapse; margin:0 0 16px; font-size:.9rem}
 .legal th,.legal td{border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top}
 .legal th{background:var(--blue-soft); color:var(--ink); font-weight:700; white-space:nowrap}
+  /* 여행 숙소 제휴 블록 */
+  .note ul.travel-list{margin:10px 0 0; padding-left:0; list-style:none; font-size:.9rem; color:var(--ink-soft)}
+  .note ul.travel-list li{position:relative; padding-left:16px; margin-bottom:7px}
+  .note ul.travel-list li::before{content:"·"; position:absolute; left:4px; top:-1px; color:var(--blue); font-weight:800}
+  .note ul.travel-list a{color:var(--blue); text-decoration:underline}
+  .travel-disclosure{margin:16px 0 0; font-size:.79rem; line-height:1.6; color:var(--muted)}
