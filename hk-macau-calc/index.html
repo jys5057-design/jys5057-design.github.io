@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>홍콩·마카오 경비 계산기 — HKD·MOP 환산, 카드 vs 현금, 3박4일 예산 | 90초 무료 도구방</title>
+<meta name="description" content="홍콩달러(HKD)·마카오파타카(MOP)를 원화로 바로 환산하고, 트래블카드와 현금 환전의 실제 차액, 1일·3박4일 여행 경비를 계산합니다. 공항철도(AEL)와 A21 버스, 페리와 금바 요금도 2026년 기준으로 정리했습니다. 회원가입 없이 무료.">
+<meta name="keywords" content="홍콩 환전 계산기, 마카오 환전 계산기, HKD 원화 환산, MOP 원화 환산, 홍콩 여행 경비, 마카오 여행 경비, 홍콩 공항철도 요금, A21 버스 요금, 홍콩 마카오 페리 요금, 금바 요금, 트래블카드 수수료">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="90초 무료 도구방">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://jys5057-design.github.io/hk-macau-calc/">
+<meta name="google-adsense-account" content="ca-pub-7442460095710796">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4bd8'/%3E%3Cpath d='M16 38h8V24h-8zm12 8h8V18h-8zm12-6h8v-12h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="90초 무료 도구방">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="홍콩·마카오 경비 계산기 — HKD·MOP 환산 & 카드 vs 현금">
+<meta property="og:description" content="홍콩·마카오 경비를 원화로 바로 계산합니다. 환율 환산, 카드 수수료와 현금 환전 차액, 1일·3박4일 예산까지 한 화면에서.">
+<meta property="og:url" content="https://jys5057-design.github.io/hk-macau-calc/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="홍콩·마카오 경비 계산기 (무료)">
+<meta name="twitter:description" content="HKD·MOP 원화 환산, 트래블카드 vs 현금, 3박4일 예산 계산. 서버 저장 없음.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "홍콩·마카오 경비 & 환전 계산기",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (웹 브라우저)",
+  "inLanguage": "ko-KR",
+  "url": "https://jys5057-design.github.io/hk-macau-calc/",
+  "description": "홍콩달러와 마카오파타카를 원화로 환산하고, 카드 결제와 현금 환전의 수수료 차액, 1일·3박4일 여행 경비를 계산하는 무료 계산기입니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "isAccessibleForFree": true,
+  "publisher": { "@type": "Organization", "name": "90초 스피드경제", "url": "https://90speedeconomy.tistory.com" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "환율은 어떤 값을 넣어야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "환전하거나 결제하는 날의 실제 적용 환율을 넣으세요. 기본값은 2026년 12월 17일 기준 1 HKD = 172.8원이며, 카드사·환전소 환율은 이 값과 다릅니다. 마카오파타카는 1 HKD = 1.03 MOP 고정 페그라서 자동으로 함께 계산됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "트래블카드가 정말 현금 환전보다 유리한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "지출 금액과 비교하는 수수료율을 넣어 보면 차액이 숫자로 나옵니다. 다만 트래블카드는 발급 조건, 무료 환전 대상 통화와 기간, 해외 ATM 인출 한도가 카드마다 다르므로 이용 전 약관을 확인해야 합니다. 소액 결제가 많은 일정이라면 현금을 조금 섞는 편이 안전합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 금액이 저장되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "서버로 전송되지 않습니다. 모든 계산은 브라우저 안에서 이뤄지고, 다시 열었을 때 이어서 계산할 수 있도록 마지막 입력값만 기기에 남습니다. 공용 기기라면 브라우저 사이트 데이터를 지우면 됩니다." }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="style.css?v=20261217">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="https://jys5057-design.github.io/">
+      <span class="brand-mark" aria-hidden="true">90</span>
+      <span class="brand-text">
+        <strong>90초 무료 도구방</strong>
+        <small>홍콩·마카오 경비 계산기</small>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="주요 메뉴">
+      <a href="#rate">환율</a>
+      <a href="#pay">결제수단</a>
+      <a href="#budget">예산</a>
+      <a href="#fare">교통비</a>
+      <a href="https://90speedeconomy.tistory.com/" target="_blank" rel="noopener">블로그</a>
+      <a class="is-cta" href="#rate">바로 계산</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">무료 · 회원가입 없음 · 서버 저장 없음</p>
+      <h1>홍콩·마카오 경비 계산기<br>환전 환율부터 3박4일 예산까지 한 번에</h1>
+      <p class="lede">
+        홍콩은 HKD, 마카오는 MOP를 쓰지만 두 통화는 고정 환율로 묶여 있어 환산이 헷갈립니다.
+        게다가 카드로 긁는 것과 현금으로 바꾸는 것의 차액은 금액이 커질수록 눈에 보이게 벌어집니다.
+        아래에서 환율만 넣으면 원화 금액, 결제수단별 실제 부담, 여행 예산이 바로 나옵니다.
+      </p>
+      <ul class="hero-points">
+        <li>HKD·MOP → KRW 즉시 환산</li>
+        <li>트래블카드 vs 현금 환전 차액</li>
+        <li>1일·3박4일 예산</li>
+        <li>2026년 실제 교통 요금 표</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="rate">
+    <div class="wrap">
+      <div class="panel">
+        <h2>1. 환율 넣고 바로 환산하기</h2>
+        <p class="hint">기본 환율은 2026년 12월 17일 기준입니다. 오늘 환전·결제에 적용되는 환율로 바꿔 넣으세요. 마카오파타카는 1 HKD = 1.03 MOP 고정 페그로 자동 계산됩니다.</p>
+        <div class="grid">
+          <div class="field">
+            <label for="rate">1 HKD = <span class="unit">원</span></label>
+            <input id="rate" type="number" inputmode="decimal" step="0.1" min="50" max="400" value="172.8">
+          </div>
+          <div class="field">
+            <label for="mopRate">1 MOP = <span class="unit">원 (자동)</span></label>
+            <input id="mopRate" type="text" readonly value="167.8">
+          </div>
+          <div class="field">
+            <label for="amt">환산할 금액</label>
+            <input id="amt" type="number" inputmode="decimal" step="1" min="0" value="1000">
+          </div>
+          <div class="field">
+            <label for="cur">통화</label>
+            <select id="cur">
+              <option value="HKD">HKD (홍콩달러)</option>
+              <option value="MOP">MOP (마카오파타카)</option>
+              <option value="KRW">KRW (원화)</option>
+            </select>
+          </div>
+        </div>
+        <div class="out" aria-live="polite">
+          <p class="big" id="convMain">—</p>
+          <p class="sub" id="convSub"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pay">
+    <div class="wrap">
+      <div class="panel">
+        <h2>2. 카드 vs 현금, 실제로 얼마 차이날까</h2>
+        <p class="hint">같은 지출을 ① 일반 신용·체크카드 ② 공항·시내 현금 환전 ③ 환전 수수료 우대 카드로 결제했을 때의 원화 부담을 비교합니다. 수수료율은 본인 카드 약관의 값으로 바꿔 넣으세요.</p>
+        <div class="grid">
+          <div class="field">
+            <label for="spend">여행 중 지출 <span class="unit">(HKD)</span></label>
+            <input id="spend" type="number" inputmode="decimal" step="10" min="0" value="3000">
+          </div>
+          <div class="field">
+            <label for="cardFee">일반카드 수수료 <span class="unit">(%)</span></label>
+            <input id="cardFee" type="number" inputmode="decimal" step="0.1" min="0" max="10" value="1.5">
+          </div>
+          <div class="field">
+            <label for="cashFee">현금 환전 스프레드 <span class="unit">(%)</span></label>
+            <input id="cashFee" type="number" inputmode="decimal" step="0.1" min="0" max="10" value="1.5">
+          </div>
+          <div class="field">
+            <label for="travelFee">환전 우대 카드 <span class="unit">(%)</span></label>
+            <input id="travelFee" type="number" inputmode="decimal" step="0.1" min="0" max="10" value="0">
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption>같은 HKD 지출을 결제수단별로 환산한 원화 부담(수수료 반영)</caption>
+            <thead>
+              <tr><th>결제수단</th><th>적용 수수료</th><th>원화 부담</th><th>가장 싼 쪽과 차액</th></tr>
+            </thead>
+            <tbody id="payBody">
+              <tr><td>일반 카드</td><td class="num" id="pf1">—</td><td class="num" id="pv1">—</td><td class="num" id="pd1">—</td></tr>
+              <tr><td>현금 환전</td><td class="num" id="pf2">—</td><td class="num" id="pv2">—</td><td class="num" id="pd2">—</td></tr>
+              <tr><td>환전 우대 카드</td><td class="num" id="pf3">—</td><td class="num" id="pv3">—</td><td class="num" id="pd3">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="out green" aria-live="polite">
+          <p class="big" id="payBest">—</p>
+          <p class="sub" id="payNote"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="budget">
+    <div class="wrap">
+      <div class="panel">
+        <h2>3. 1일·3박4일 예산 계산</h2>
+        <p class="hint">숙박·식비·교통을 1인 기준 HKD로 넣으면 총액과 하루 평균이 나옵니다. 공항 이동과 마카오 왕복은 2026년 12월 확인한 실제 요금을 기본값으로 넣어 두었습니다.</p>
+        <div class="grid">
+          <div class="field">
+            <label for="days">여행 일수 <span class="unit">(일)</span></label>
+            <input id="days" type="number" inputmode="numeric" step="1" min="1" max="30" value="4">
+          </div>
+          <div class="field">
+            <label for="nights">숙박 <span class="unit">(박)</span></label>
+            <input id="nights" type="number" inputmode="numeric" step="1" min="0" max="29" value="3">
+          </div>
+          <div class="field">
+            <label for="food">식비 <span class="unit">(HKD/일)</span></label>
+            <input id="food" type="number" inputmode="decimal" step="10" min="0" value="350">
+          </div>
+          <div class="field">
+            <label for="etc">시내교통·기타 <span class="unit">(HKD/일)</span></label>
+            <input id="etc" type="number" inputmode="decimal" step="10" min="0" value="60">
+          </div>
+          <div class="field">
+            <label for="hotel">숙박비 <span class="unit">(HKD/박)</span></label>
+            <input id="hotel" type="number" inputmode="decimal" step="50" min="0" value="900">
+          </div>
+          <div class="field">
+            <label for="airport">공항 ↔ 시내 (1인 왕복)</label>
+            <select id="airport">
+              <option value="260">공항철도 QR 티켓 130×2 = 260</option>
+              <option value="240" selected>공항철도 옥토퍼스·컨택리스 120×2 = 240</option>
+              <option value="215">공항철도 왕복권 215 (홍콩역)</option>
+              <option value="69.2">A21 버스 34.6×2 = 69.2</option>
+              <option value="51.9">A21 당일 왕복 할인 34.6+17.3 = 51.9</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="macau">마카오 왕복 (1인, 안 가면 0)</label>
+            <select id="macau">
+              <option value="388" selected>페리 주중 194×2 = 388</option>
+              <option value="424">페리 주말·공휴일 212×2 = 424</option>
+              <option value="130">금바(대교 셔틀) 65×2 = 130</option>
+              <option value="199.2">금바 65×2 + 시내↔홍콩口岸 버스 34.6×2</option>
+              <option value="0">마카오에 가지 않음</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption id="budgetCaption">1인 기준 예상 경비</caption>
+            <thead>
+              <tr><th>항목</th><th>계산</th><th>HKD</th><th>원화</th></tr>
+            </thead>
+            <tbody id="budgetBody"></tbody>
+          </table>
+        </div>
+        <div class="out" aria-live="polite">
+          <p class="big" id="budgetTotal">—</p>
+          <p class="sub" id="budgetSub"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fare">
+    <div class="wrap">
+      <div class="panel">
+        <h2>4. 2026년 실제 교통 요금 (직접 확인한 값)</h2>
+        <p class="hint">아래 요금은 2026년 12월 17일 각 운영사 공식 자료로 확인한 값입니다. 요금은 인상될 수 있으니 결제 전에 한 번 더 확인하세요.</p>
+        <div class="table-scroll">
+          <table>
+            <caption>공항 → 홍콩 시내</caption>
+            <thead>
+              <tr><th>수단</th><th>요금</th><th>소요</th><th>특징</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>공항철도 AEL (홍콩역)</td><td class="num">HK$120 <span class="pill">옥토퍼스</span><br>HK$130 <span class="pill a">QR 티켓</span></td><td class="num">약 24분</td><td>10분 간격, 정시성 최고. 구룡역 105/115, 칭이역 73/80</td></tr>
+              <tr><td>AEL 왕복권 (홍콩역)</td><td class="num">HK$215</td><td class="num">약 24분</td><td>편도 2장(260)보다 45 저렴</td></tr>
+              <tr><td>시티버스 A21</td><td class="num">HK$34.6</td><td class="num">약 84분</td><td>침사추이·몽콕 노선 정류장 하차, 짐 보관대 있음. 같은 날 왕복은 17.3</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption>홍콩 → 마카오 (1인 편도)</caption>
+            <thead>
+              <tr><th>수단</th><th>요금</th><th>소요</th><th>특징</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>터보젯 페리</td><td class="num">HK$194 <span class="pill">주중</span><br>HK$212 <span class="pill a">주말</span></td><td class="num">약 1시간</td><td>셩완 페리터미널 출발, 야간 242. 조기예약 할인 별도</td></tr>
+              <tr><td>코타이 워터젯</td><td class="num">HK$192 <span class="pill">주중</span><br>HK$209 <span class="pill a">주말</span></td><td class="num">약 1시간</td><td>타이파 터미널 착항, 야간 242</td></tr>
+              <tr><td>금바(대교 셔틀)</td><td class="num">HK$65 <span class="pill g">주간</span><br>HK$70 <span class="pill a">야간</span></td><td class="num">약 40분</td><td>24시간, 5~15분 간격. 홍콩口岸까지 버스로 먼저 이동</td></tr>
+              <tr><td>마카오 시내버스</td><td class="num">MOP 6</td><td class="num">—</td><td>현금은 잔돈 없음, 마카오패스는 3. 환승 할인 있음</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="affiliate">
+        <h2>예약 전에 최저가 확인</h2>
+        <p>아래 링크에서 실제 판매 가격과 잔여 좌석을 확인할 수 있습니다. 블로그에 환율·수수료까지 넣은 3박4일 경비 정리도 함께 올려 두었습니다.</p>
+        <ul class="aff-list">
+          <li>
+            <div>
+              <strong>홍콩 공항철도(AEL) QR 티켓</strong><br>
+              <span>역별 옵션 가격 확인 · 개찰구 QR 입장</span>
+            </div>
+            <a class="btn btn-primary" href="https://kr.trip.com/things-to-do/detail/58790927/?Allianceid=11754541&amp;SID=338645581&amp;trip_sub1=hkmo_gh_1&amp;trip_sub3=D22306545" target="_blank" rel="sponsored nofollow noopener">최저가 확인</a>
+          </li>
+          <li>
+            <div>
+              <strong>홍콩 ↔ 마카오 페리 티켓</strong><br>
+              <span>셩완 ↔ 마카오 타이파, 시간대 선택</span>
+            </div>
+            <a class="btn btn-primary" href="https://kr.trip.com/things-to-do/detail/49257771/?Allianceid=11754541&amp;SID=338645581&amp;trip_sub1=hkmo_gh_2&amp;trip_sub3=D22306545" target="_blank" rel="sponsored nofollow noopener">최저가 확인</a>
+          </li>
+        </ul>
+        <p class="disclosure">
+          이 사이트의 여행 상품 링크는 트립닷컴 파트너 제휴 활동의 일환으로, 링크를 통해 예약할 경우 이에 따른 일정액의 수수료를 제공받습니다.
+          링크를 거치지 않고 예약할 때와 가격은 같습니다. 요금과 잔여 좌석은 날짜에 따라 달라지므로 결제 전에 판매 화면에서 확인하세요.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>자주 묻는 질문</h2>
+      </div>
+      <details open>
+        <summary>환율은 어떤 값을 넣어야 하나요?</summary>
+        <p>환전하거나 결제하는 날 실제로 적용되는 환율을 넣으세요. 기본값 172.8원은 2026년 12월 17일 기준 시장 환율이고, 카드사·환전소가 적용하는 환율은 여기에 수수료가 붙어 다릅니다. 마카오파타카는 1 HKD = 1.03 MOP 고정 페그라서 자동으로 함께 계산됩니다.</p>
+      </details>
+      <details>
+        <summary>트래블카드가 정말 현금 환전보다 유리한가요?</summary>
+        <p>지출 금액과 비교 수수료율을 넣으면 차액이 숫자로 나옵니다. 다만 카드마다 무료 환전 대상 통화와 기간, 해외 ATM 인출 한도, 발급 조건이 다릅니다. 예를 들어 하나카드 트래블로그는 HKD·MOP를 포함한 58종 통화 무료 환전을 2026년 12월 말까지 안내하고 있고, USD·JPY·EUR·GBP는 상시 대상입니다. 소액 결제가 많은 일정은 현금을 조금 섞는 편이 안전합니다.</p>
+      </details>
+      <details>
+        <summary>홍콩에서 마카오로 갈 때 페리와 금바 중 뭐가 싼가요?</summary>
+        <p>요금만 보면 금바(대교 셔틀)가 65 HKD로 페리(192~194 HKD)의 3분의 1 수준입니다. 다만 홍콩口岸까지 버스로 이동하는 시간과 요금이 붙고, 페리는 시내 한복판에서 바로 타서 마카오 시내에 내립니다. 짐이 많거나 하루 일정이면 페리, 시간이 넉넉하고 비용을 줄이려면 금바가 맞습니다.</p>
+      </details>
+      <details>
+        <summary>입력한 금액이 저장되나요?</summary>
+        <p>서버로 전송되지 않습니다. 모든 계산은 브라우저 안에서 이뤄지고, 마지막 입력값만 기기에 남습니다. 공용 기기에서는 브라우저 사이트 데이터를 지우면 됩니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="panel">
+        <h2>이 계산기에서 쓰는 기준</h2>
+        <p class="hint" style="margin:0">
+          환산은 입력한 환율을 그대로 곱하는 단순 계산입니다. 결제수단 비교의 수수료율은 사용자가 넣은 값이며,
+          실제 청구 금액은 카드사 환율·브랜드 수수료·해외원화결제(DCC) 선택에 따라 달라질 수 있습니다.
+          교통 요금은 2026년 12월 17일 확인 기준(MTR, 시티버스·수도권 교통 자료, HZMB 셔틀버스, 터보젯·코타이 워터젯, 마카오 DSAT)입니다.
+          이 계산기는 여행 경비 산정을 돕는 도구이며, 특정 카드나 상품의 가입 권유가 아닙니다.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="brand-line">90초 무료 도구방</p>
+    <p>이 사이트의 도구는 여행·투자·블로그 작업을 돕는 무료 웹 유틸리티입니다. 계산 결과의 활용과 최종 판단의 책임은 사용자에게 있습니다.</p>
+    <nav aria-label="사이트 정보">
+      <a href="https://jys5057-design.github.io/">도구방 홈</a>
+      <span class="sep">·</span>
+      <a href="https://jys5057-design.github.io/stock-calc/">주식·ETF 계산기</a>
+      <span class="sep">·</span>
+      <a href="https://jys5057-design.github.io/blogger-tools/">블로그 썸네일·비교표</a>
+      <span class="sep">·</span>
+      <a href="https://jys5057-design.github.io/privacy.html">개인정보처리방침 및 광고 고지</a>
+      <span class="sep">·</span>
+      <a href="https://90speedeconomy.tistory.com" target="_blank" rel="noopener">블로그</a>
+    </nav>
+    <p style="margin:12px 0 0">© 2026 90초 무료 도구방 · 90초 스피드경제</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var MOP_PER_HKD = 1.03;
+  var KEY = "hkmacau-calc-v1";
+  var $ = function(id){ return document.getElementById(id); };
+  var nf = new Intl.NumberFormat("ko-KR");
+  function won(v){ return nf.format(Math.round(v)) + "원"; }
+  function hkd(v){ return "HK$" + (Math.round(v*10)/10).toLocaleString("ko-KR"); }
+  function num(el, dflt){
+    var v = parseFloat(String(el.value).replace(/,/g, ""));
+    return isFinite(v) ? v : dflt;
+  }
+
+  var rateEl = $("rate"), mopEl = $("mopRate"), amtEl = $("amt"), curEl = $("cur");
+  var spendEl = $("spend"), cardEl = $("cardFee"), cashEl = $("cashFee"), travelEl = $("travelFee");
+  var daysEl = $("days"), nightsEl = $("nights"), foodEl = $("food"), etcEl = $("etc"),
+      hotelEl = $("hotel"), airportEl = $("airport"), macauEl = $("macau");
+
+  function rate(){ return Math.max(1, num(rateEl, 172.8)); }
+
+  function conv(){
+    var r = rate();
+    mopEl.value = (Math.round((r / MOP_PER_HKD) * 10) / 10).toFixed(1);
+    var a = Math.max(0, num(amtEl, 0)), c = curEl.value, out, sub;
+    if (c === "HKD"){ out = won(a * r); sub = hkd(a) + " = " + won(a*r) + " · 1 HKD = " + r + "원"; }
+    else if (c === "MOP"){ var rm = r / MOP_PER_HKD; out = won(a * rm); sub = "MOP " + a.toLocaleString("ko-KR") + " = " + won(a*rm) + " · 1 MOP = " + (Math.round(rm*10)/10) + "원"; }
+    else { out = "HK$" + (Math.round((a / r) * 10) / 10).toLocaleString("ko-KR"); sub = won(a) + " = " + out + " · 1 HKD = " + r + "원"; }
+    $("convMain").textContent = out;
+    $("convSub").textContent = sub;
+  }
+
+  function pay(){
+    var r = rate(), s = Math.max(0, num(spendEl, 0));
+    var fees = [num(cardEl, 1.5), num(cashEl, 1.5), num(travelEl, 0)];
+    var base = s * r;
+    var vals = fees.map(function(f){ return base * (1 + f/100); });
+    var min = Math.min.apply(null, vals);
+    var ids = [["pf","pv","pd"],["pf","pv","pd"]];
+    ["1","2","3"].forEach(function(k, i){
+      $("pf"+k).textContent = fees[i].toFixed(1) + "%";
+      $("pv"+k).textContent = won(vals[i]);
+      $("pd"+k).textContent = (vals[i] - min < 1) ? "가장 저렴" : "+" + won(vals[i] - min);
+    });
+    var names = ["일반 카드","현금 환전","환전 우대 카드"];
+    var bi = vals.indexOf(min);
+    $("payBest").textContent = names[bi] + "가 가장 저렴 · " + won(min);
+    var maxV = Math.max.apply(null, vals);
+    $("payNote").textContent = "HKD " + nf.format(s) + " 지출 기준, 가장 비싼 방법과 차액 " + won(maxV - min) + " (" + (Math.round(((maxV-min)/min)*1000)/10) + "%)";
+  }
+
+  function budget(){
+    var r = rate();
+    var days = Math.max(1, Math.round(num(daysEl, 4)));
+    var nights = Math.max(0, Math.round(num(nightsEl, 3)));
+    var food = Math.max(0, num(foodEl, 0)) * days;
+    var etc = Math.max(0, num(etcEl, 0)) * days;
+    var hotel = Math.max(0, num(hotelEl, 0)) * nights;
+    var airport = parseFloat(airportEl.value) || 0;
+    var macau = parseFloat(macauEl.value) || 0;
+    var rows = [
+      ["숙박", nights + "박 × " + hkd(Math.max(0, num(hotelEl,0))), hotel],
+      ["식비", days + "일 × " + hkd(Math.max(0, num(foodEl,0))), food],
+      ["시내교통·기타", days + "일 × " + hkd(Math.max(0, num(etcEl,0))), etc],
+      ["공항 ↔ 시내", "왕복 1인", airport],
+      ["마카오 왕복", macau ? "왕복 1인" : "미방문", macau]
+    ];
+    var total = rows.reduce(function(a, x){ return a + x[2]; }, 0);
+    var body = $("budgetBody");
+    body.innerHTML = rows.map(function(x){
+      return "<tr><td>" + x[0] + "</td><td>" + x[1] + "</td><td class='num'>" + hkd(x[2]) + "</td><td class='num'>" + won(x[2]*r) + "</td></tr>";
+    }).join("") + "<tr class='total'><td>합계</td><td>" + days + "일 기준</td><td class='num'>" + hkd(total) + "</td><td class='num'>" + won(total*r) + "</td></tr>";
+    $("budgetCaption").textContent = "1인 기준 예상 경비 (" + days + "일 " + nights + "박)";
+    $("budgetTotal").textContent = "1인 약 " + won(total * r);
+    var perDay = total / days;
+    $("budgetSub").textContent = "HK$" + nf.format(Math.round(total)) + " · 하루 평균 " + won(perDay * r) + " · 숙박 포함, 항공권 제외";
+  }
+
+  function save(){
+    try {
+      localStorage.setItem(KEY, JSON.stringify({
+        rate: rateEl.value, amt: amtEl.value, cur: curEl.value, spend: spendEl.value,
+        card: cardEl.value, cash: cashEl.value, travel: travelEl.value,
+        days: daysEl.value, nights: nightsEl.value, food: foodEl.value, etc: etcEl.value,
+        hotel: hotelEl.value, airport: airportEl.value, macau: macauEl.value
+      }));
+    } catch(e){}
+  }
+  function load(){
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (!s) return;
+      var map = { rate: rateEl, amt: amtEl, cur: curEl, spend: spendEl, card: cardEl, cash: cashEl,
+                  travel: travelEl, days: daysEl, nights: nightsEl, food: foodEl, etc: etcEl,
+                  hotel: hotelEl, airport: airportEl, macau: macauEl };
+      Object.keys(map).forEach(function(k){ if (s[k] !== undefined && s[k] !== null) map[k].value = s[k]; });
+    } catch(e){}
+  }
+
+  function all(){ conv(); pay(); budget(); save(); }
+
+  [rateEl, amtEl, curEl, spendEl, cardEl, cashEl, travelEl, daysEl, nightsEl, foodEl, etcEl, hotelEl, airportEl, macauEl]
+    .forEach(function(el){ el.addEventListener("input", all); el.addEventListener("change", all); });
+
+  load(); all();
+})();
+</script>
+</body>
+</html>

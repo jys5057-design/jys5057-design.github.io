@@ -76,6 +76,7 @@
   .tool-tag{display:inline-block; align-self:flex-start; padding:4px 10px; border-radius:8px; font-size:.72rem; font-weight:800; letter-spacing:.03em}
   .tool-tag.blue{background:var(--blue-soft); color:var(--blue)}
   .tool-tag.green{background:var(--green-soft); color:var(--green)}
+  .tool-tag.amber{background:var(--amber-soft); color:var(--amber)}
   .tool h3{margin:14px 0 8px; font-size:1.16rem; letter-spacing:-.025em}
   .tool p.desc{margin:0 0 14px; color:var(--ink-soft); font-size:.93rem}
   .tool ul.feats{margin:0 0 20px; padding-left:0; list-style:none; font-size:.9rem; color:var(--ink-soft)}
