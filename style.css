@@ -94,7 +94,7 @@
   .steps li span{color:var(--ink-soft); font-size:.9rem}
 
   /* notice blocks */
-  .cards2{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); align-items:start}
+  .cards2{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr)); align-items:start}
   .note{padding:20px 22px; border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:12px; background:var(--bg-soft)}
   .note h3{margin:0 0 8px; font-size:.98rem}
   .note p{margin:0; font-size:.9rem; color:var(--ink-soft)}
@@ -158,3 +158,37 @@
   .note ul.travel-list li::before{content:"·"; position:absolute; left:4px; top:-1px; color:var(--blue); font-weight:800}
   .note ul.travel-list a{color:var(--blue); text-decoration:underline}
   .travel-disclosure{margin:16px 0 0; font-size:.79rem; line-height:1.6; color:var(--muted)}
+
+  /* 2026-12-20 상단 바로가기 · 제휴 CTA 버튼 가시성 보강 */
+  .quick-nav{display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 0; padding:0; list-style:none}
+  .quick-nav a{display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:9px 14px; border:1px solid var(--line); border-radius:999px; background:var(--bg-soft); color:var(--ink); font-size:.84rem; font-weight:700; text-decoration:none}
+  .quick-nav a.is-hot{border-color:var(--green); background:var(--green-soft); color:var(--green)}
+  .quick-nav a.is-deal{border-color:var(--amber); background:var(--amber-soft); color:var(--amber)}
+  .quick-nav a:hover{border-color:var(--blue); color:var(--blue); text-decoration:none}
+  .aff-grid{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr)); align-items:start}
+  .aff-card{padding:20px 22px; border:1px solid var(--line); border-radius:14px; background:var(--bg-soft); box-shadow:var(--shadow)}
+  .aff-card h3{margin:8px 0 6px; font-size:1.02rem; letter-spacing:-.02em}
+  .aff-card > p{margin:0 0 12px; color:var(--ink-soft); font-size:.9rem}
+  .aff-tag{display:inline-block; margin:0; padding:4px 10px; border-radius:8px; background:var(--green-soft); color:var(--green); font-size:.72rem; font-weight:800}
+  .aff-tag.deal{background:var(--amber-soft); color:var(--amber)}
+  ul.aff-list{margin:0; padding:0; list-style:none; display:grid; gap:8px}
+  ul.aff-list li{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 12px; padding:11px 12px; border:1px solid var(--line-soft); border-radius:10px; background:var(--bg)}
+  ul.aff-list li .aff-name{flex:1 1 150px; min-width:0}
+  ul.aff-list li .aff-name strong{display:block; font-size:.92rem; line-height:1.45}
+  ul.aff-list li .aff-name span{display:block; color:var(--muted); font-size:.79rem; line-height:1.45}
+  .btn-aff{flex:0 0 auto; padding:10px 14px; border-radius:999px; background:var(--green); color:#fff; font-size:.83rem; font-weight:800; white-space:nowrap}
+  .btn-aff:hover{background:#095f47; text-decoration:none}
+  .btn-aff.btn-deal{background:var(--amber); color:#fff}
+  .btn-aff.btn-deal:hover{background:#6e4700}
+  @media (prefers-color-scheme: dark){ .btn-aff{background:#0f7a5a} .btn-aff.btn-deal{background:#9a6a12} }
+  .hub-actions{display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 0}
+  .hub-actions .btn{flex:1 1 200px}
+  .deal-jump{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 0; padding:0; list-style:none}
+  .deal-jump a{display:inline-flex; padding:8px 12px; border:1px solid var(--line); border-radius:999px; background:var(--bg-soft); color:var(--ink-soft); font-size:.82rem; font-weight:700}
+  @media (max-width:640px){
+    .quick-nav a{flex:1 1 auto; padding:10px 12px; font-size:.82rem}
+    ul.aff-list li{align-items:stretch}
+    ul.aff-list li .btn-aff{flex:1 1 100%; text-align:center}
+    .hero-actions .btn, .hub-actions .btn{flex:1 1 100%}
+    .cards2, .aff-grid{grid-template-columns:1fr}
+  }

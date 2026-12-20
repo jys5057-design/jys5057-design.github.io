@@ -118,3 +118,15 @@
     th,td{padding:9px 7px}
     .panel{padding:16px}
   }
+
+  /* 2026-12-20 CTA 가시성 · 모바일 보강 */
+  .hero-actions{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 0}
+  .btn-aff{background:var(--green); color:#fff}
+  .btn-aff:hover{background:#095f47}
+  .fare-cta{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin:12px 0 18px; padding:12px 14px; border-left:4px solid var(--green); border-radius:10px; background:var(--green-soft)}
+  .fare-cta span{font-size:.85rem; color:var(--ink-soft)}
+  .affiliate{scroll-margin-top:78px}
+  @media (max-width:560px){
+    .hero-actions .btn{flex:1 1 100%}
+    .fare-cta .btn{width:100%}
+  }
