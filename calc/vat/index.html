@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>부가가치세 계산기 2026 — 공급가액·부가세 10% 역산, 합계금액 포함·별도 | 90초 무료 도구방</title>
+<meta name="description" content="공급가액·부가가치세·합계금액(공급대가)을 10% 세율로 서로 바꿔 계산합니다. 부가세 포함 금액을 1.1로 나누는 역산과 공급가액에서 부가세를 더하는 가산을 모두 지원하고, 일반과세자와 간이과세자(직전 연도 공급대가 1억 400만 원 미만)의 신고 기한·계산법을 정리했습니다. 무료·회원가입 없음.">
+<meta name="keywords" content="부가가치세 계산기, 부가세 계산기, 공급가액 계산, 부가세 포함 역산, 합계금액 1.1, 부가세 10%, 간이과세자 기준 1억 400만원, 부가세 신고기한, 공급대가, 세금계산서">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="90초 무료 도구방">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://jys5057-design.github.io/calc/vat/">
+<meta name="google-adsense-account" content="ca-pub-7442460095710796">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4bd8'/%3E%3Cpath d='M18 40h8V26h-8zm14 0h8V18h-8zm14 0h8v-9h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="90초 무료 도구방">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부가가치세 계산기 — 공급가액·부가세·합계금액 10% 상호 환산">
+<meta property="og:description" content="공급가액·부가세·합계금액을 10%로 바로 환산하고, 신고 기한과 간이과세 기준도 확인하세요.">
+<meta property="og:url" content="https://jys5057-design.github.io/calc/vat/">
+<meta property="og:image" content="https://jys5057-design.github.io/calc/vat/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="부가가치세 계산기 무료 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="부가가치세 계산기 — 공급가액·부가세·합계금액 10% 상호 환산">
+<meta name="twitter:description" content="공급가액·부가세·합계금액을 10%로 바로 환산하고, 신고 기한과 간이과세 기준도 확인하세요.">
+<meta name="twitter:image" content="https://jys5057-design.github.io/calc/vat/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "부가가치세 계산기",
+  "url": "https://jys5057-design.github.io/calc/vat/",
+  "description": "공급가액·부가가치세·합계금액(공급대가)을 10% 세율로 서로 바꿔 계산합니다. 부가세 포함 금액을 1.1로 나누는 역산과 공급가액에서 부가세를 더하는 가산을 모두 지원하고, 일반과세자와 간이과세자(직전 연도 공급대가 1억 400만 원 미만)의 신고 기한·계산법을 정리했습니다. 무료·회원가입 없음.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (웹 브라우저)",
+  "browserRequirements": "JavaScript",
+  "inLanguage": "ko-KR",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-26",
+  "featureList": [
+    "공급가액·합계금액·부가세 기준 환산",
+    "부가세 포함 금액 ÷ 1.1 역산",
+    "면세·영세율 0% 지원",
+    "일반·간이과세 기준과 신고 기한 안내"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "90초 스피드경제",
+    "url": "https://90speedeconomy.tistory.com"
+  },
+  "mainEntityOfPage": "https://jys5057-design.github.io/calc/vat/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "부가세 포함 100만 원이면 공급가액과 부가세는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "공급가액은 1,000,000 ÷ 1.1 = 909,091원, 부가세는 90,909원입니다. 합계 110만 원이면 공급가액 100만 원, 부가세 10만 원입니다. 부가세 포함 금액에서 10%를 바로 빼면 90만 원이 나와 틀리므로 반드시 1.1로 나누세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "간이과세자와 일반과세자는 어떻게 나뉘나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "직전 연도 공급대가 합계액이 1억 400만 원 미만인 개인사업자가 간이과세자입니다. 부동산임대업·과세유흥장소는 4,800만 원 미만입니다. 기준을 넘으면 그 다음 해 7월 1일부터 일반과세자로 바뀝니다. 법인과 일부 업종은 매출과 무관하게 일반과세자입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부가가치세 신고·납부 기한은 언제인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "개인 일반과세자는 1기(1~6월)분을 7월 25일, 2기(7~12월)분을 다음 해 1월 25일까지 신고·납부합니다. 간이과세자는 다음 해 1월 25일까지 한 번 신고합니다. 법인은 4월·7월·10월·다음 해 1월 25일까지 신고합니다. 기한이 주말·공휴일이면 다음 영업일까지 연장됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "면세와 영세율은 어떻게 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "면세는 부가세를 받지 않는 거래로, 매출에 대한 세금계산서를 발급하지 않고 매입세액도 공제하지 못합니다. 영세율(0%)은 세율이 0%지만 과세 거래로 분류되어 세금계산서를 발급할 수 있고 매입세액을 공제·환급받을 수 있습니다. 수출 등이 영세율에 해당합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "90초 무료 도구방",
+      "item": "https://jys5057-design.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "생활 계산기",
+      "item": "https://jys5057-design.github.io/calc/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "부가가치세 계산기",
+      "item": "https://jys5057-design.github.io/calc/vat/"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/calc.css?v=20261226">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">90</span>
+      <span class="brand-text">
+        <strong>90초 생활계산기</strong>
+        <small>무료 · 회원가입 없음 · 서버 저장 없음</small>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="주요 메뉴">
+      <a href="../">계산기 전체</a>
+      <a href="#calc">계산하기</a>
+      <a href="#guide">계산 방법</a>
+      <a href="#faq">FAQ</a>
+      <a href="../../">도구방</a>
+      <a class="is-cta" href="#calc">바로 계산</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumb wrap" aria-label="위치">
+  <a href="../../">90초 무료 도구방</a> › <a href="../">생활 계산기</a> › <span>부가가치세 계산기</span>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">부가가치세법 제29조·제30조 · 2026년 기준</p>
+    <h1>부가가치세 계산기<br><span class="accent">공급가액·부가세·합계</span> 10%로 바로 환산</h1>
+    <p class="lede">견적서를 쓸 때 '공급가액 100만 원'인지 '부가세 포함 110만 원'인지 헷갈리기 쉽습니다. 부가세 포함 금액에서 공급가액을 구할 때는 10%를 빼는 게 아니라 <strong>1.1로 나눠야</strong> 정확합니다. 금액을 넣는 기준을 고르면 나머지 두 금액이 바로 계산됩니다.</p>
+    <ul class="hero-points"><li>공급가액·합계·부가세 기준 모두 지원</li><li>부가세 포함 금액 ÷ 1.1 역산</li><li>일반·간이과세 기준과 신고 기한</li><li>면세·영세율 0% 선택</li></ul>
+  </div>
+</div>
+
+<section id="calc">
+  <div class="wrap">
+    <div class="calc-grid">
+      <div class="panel inputs">
+        <h2>값 입력</h2>
+        <p class="hint">가진 금액이 공급가액(부가세 별도)인지, 합계금액(부가세 포함)인지, 부가세만 있는지 먼저 고르세요.</p>
+        
+<div class="field">
+  <label for="vat-base">내가 가진 금액의 기준</label>
+  <div class="input-wrap"><select id="vat-base">
+    <option value="supply">공급가액 (부가세 별도)</option>
+    <option value="total">합계금액 (부가세 포함 · 공급대가)</option>
+    <option value="tax">부가가치세만 입력</option>
+  </select></div>
+</div>
+<div class="field">
+  <label for="vat-amount" id="vat-amount-label">공급가액</label>
+  <div class="input-wrap"><input id="vat-amount" type="number" inputmode="numeric" min="0" step="1000" value="1000000"><span class="unit">원</span></div>
+</div>
+<div class="field">
+  <label for="vat-rate">세율</label>
+  <div class="input-wrap"><select id="vat-rate">
+    <option value="10">10% (과세)</option>
+    <option value="0">0% (면세·영세율)</option>
+  </select></div>
+  <p class="help">일반 과세 재화·용역은 10%, 면세·영세율은 0%입니다.</p>
+</div>
+
+      </div>
+      <div class="panel result" aria-live="polite">
+        <h2>계산 결과</h2>
+        <p class="hint">원 단위로 반올림했습니다. 세금계산서·현금영수증의 실제 금액은 공급가액과 부가세를 각각 원 단위로 처리합니다.</p>
+        
+<div class="result-main">
+  <span class="result-label">부가가치세</span>
+  <strong id="vat-out">0<small>원</small></strong>
+  <p class="sub" id="vat-sub"></p>
+</div>
+<div class="result-sub">
+  <div><span>공급가액 (부가세 별도)</span><strong id="vat-supply">0원</strong></div>
+  <div><span>부가가치세</span><strong id="vat-tax">0원</strong></div>
+  <div><span>합계금액 (부가세 포함)</span><strong id="vat-total">0원</strong></div>
+  <div><span>세율</span><strong id="vat-r">10%</strong></div>
+</div>
+<table class="brk">
+  <tbody>
+    <tr><td>입력 기준</td><td id="vat-mode2">공급가액</td></tr>
+    <tr><td>공급가액 (부가세 별도)</td><td id="vat-s2">0원</td></tr>
+    <tr><td>부가가치세 (공급가액 × 세율)</td><td id="vat-t2">0원</td></tr>
+    <tr class="total"><td>합계금액 (공급대가)</td><td id="vat-m2">0원</td></tr>
+  </tbody>
+</table>
+<div class="warn-box" id="vat-warn"><strong>면세와 영세율은 다릅니다.</strong> 면세는 부가세를 받지 않고 매입세액도 공제하지 못하며, 영세율(0%)은 세금계산서를 발급하고 매입세액을 공제받을 수 있습니다. 어떤 거래인지에 따라 세금계산서 발급·신고 의무가 달라집니다.</div>
+
+      </div>
+    </div>
+    <p class="privacy-line">입력한 값은 서버로 전송되지 않고 이 브라우저 안에서만 계산합니다. · 기준일 2026-12-26</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="ad-slot" data-ad="calc-mid"><!-- AdSense 광고 코드 --></div>
+</div>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="prose">
+      
+<h2>부가가치세 10% 계산의 기본</h2>
+<p>부가가치세는 상품(재화)을 사고팔거나 용역을 제공할 때 발생하는 부가가치에 붙는 세금입니다. 세율은 단일 <strong>10%</strong>이고, 사업자는 최종소비자에게 받은 부가세를 세무서에 납부합니다(부가가치세법 제29조·제30조).</p>
+<div class="formula">합계금액(공급대가) = 공급가액 × 1.1<br>공급가액 = 합계금액 ÷ 1.1 (합계금액 × 100/110)<br>부가가치세 = 공급가액 × 10% = 합계금액 − 공급가액</div>
+<h3>자주 쓰는 환산 예시</h3>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>입력</th><th>공급가액</th><th>부가세</th><th>합계</th></tr></thead>
+<tbody>
+<tr><td>공급가액 100만 원 (별도)</td><td>1,000,000원</td><td>100,000원</td><td>1,100,000원</td></tr>
+<tr><td>합계 110만 원 (포함)</td><td>1,000,000원</td><td>100,000원</td><td>1,100,000원</td></tr>
+<tr><td>합계 100만 원 (포함)</td><td>909,091원</td><td>90,909원</td><td>1,000,000원</td></tr>
+<tr><td>부가세 10만 원만 입력</td><td>1,000,000원</td><td>100,000원</td><td>1,100,000원</td></tr>
+</tbody></table></div>
+<h3>일반과세자와 간이과세자</h3>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>구분</th><th>일반과세자</th><th>간이과세자</th></tr></thead>
+<tbody>
+<tr><td>대상</td><td>직전 연도 공급대가 1억 400만 원 이상 개인·법인 전원</td><td>직전 연도 공급대가 1억 400만 원 미만 개인사업자(부동산임대·과세유흥장소는 4,800만 원 미만)</td></tr>
+<tr><td>계산</td><td>매출세액(공급가액 × 10%) − 매입세액</td><td>공급대가 × 업종별 부가가치율(15~40%) × 10% − 공제세액</td></tr>
+<tr><td>매입 공제</td><td>적격증빙 매입세액 전액</td><td>세금계산서 등 수취분 공급대가 × 0.5%</td></tr>
+<tr><td>환급</td><td>가능</td><td>불가(납부세액 0원 처리)</td></tr>
+<tr><td>신고 횟수</td><td>개인 연 2회(7.25 / 다음 해 1.25), 법인 연 4회</td><td>연 1회(다음 해 1.25. 단, 상반기 세금계산서 발급 시 7.25)</td></tr>
+</tbody></table></div>
+<p class="table-note">간이과세자 중 해당 과세기간 공급대가 4,800만 원 미만이면 납부의무가 면제됩니다(신고 의무는 남음). 직전 연도 공급대가가 4,800만 원 이상인 간이과세자는 세금계산서 발급 의무가 있습니다.</p>
+<h3>2026년 부가세 신고·납부 기한</h3>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>구분</th><th>과세기간</th><th>신고·납부 기한</th></tr></thead>
+<tbody>
+<tr><td>개인 일반과세자 1기</td><td>1월 1일 ~ 6월 30일</td><td>2026년 7월 27일(7월 25일 토요일 순연)</td></tr>
+<tr><td>개인 일반과세자 2기</td><td>7월 1일 ~ 12월 31일</td><td>2027년 1월 25일</td></tr>
+<tr><td>법인</td><td>분기별</td><td>4월·7월·10월·다음 해 1월 각 25일</td></tr>
+<tr><td>간이과세자</td><td>1월 1일 ~ 12월 31일</td><td>2027년 1월 25일</td></tr>
+<tr><td>폐업 시</td><td>폐업일이 속한 달까지</td><td>다음 달 25일</td></tr>
+</tbody></table></div>
+<h3>간이과세자의 업종별 부가가치율</h3>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>업종</th><th>부가가치율</th><th>실효 부가세율</th></tr></thead>
+<tbody>
+<tr><td>소매업, 음식점업, 재생용 재료수집·판매업</td><td>15%</td><td>1.5%</td></tr>
+<tr><td>제조업, 농·임·어업, 소화물 전문 운송업</td><td>20%</td><td>2.0%</td></tr>
+<tr><td>숙박업</td><td>25%</td><td>2.5%</td></tr>
+<tr><td>건설업, 운수·창고업, 정보통신업, 그 밖의 서비스업</td><td>30%</td><td>3.0%</td></tr>
+<tr><td>금융·보험 관련, 전문·과학·기술, 사업지원·임대, 부동산 관련·임대업</td><td>40%</td><td>4.0%</td></tr>
+</tbody></table></div>
+<h3>사업자가 자주 놓치는 것</h3>
+<ul>
+<li><strong>적격증빙</strong>: 매입세액을 공제받으려면 세금계산서·신용카드매출전표·현금영수증(지출증빙)이 있어야 합니다. 간이영수증은 공제되지 않습니다.</li>
+<li><strong>불공제 매입세액</strong>: 비영업용 소형승용차 구입·임차·유지비, 접대비, 면세사업 관련 매입세액은 공제되지 않습니다.</li>
+<li><strong>예정고지</strong>: 개인 일반과세자는 4월·10월에 직전 납부세액의 50%가 예정고지됩니다(50만 원 미만 등 제외). 확정신고 때 기납부세액으로 차감됩니다.</li>
+<li><strong>기한 연장</strong>: 마지막 날이 토·일요일·공휴일이면 다음 영업일까지입니다.</li>
+</ul>
+
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>자주 묻는 질문</h2>
+      <p>부가가치세 계산기에서 가장 많이 헷갈리는 질문만 모았습니다.</p>
+    </div>
+    <div class="faq">
+<details open>
+  <summary>부가세 포함 100만 원이면 공급가액과 부가세는 얼마인가요?</summary>
+  <div class="ans"><p>공급가액은 1,000,000 ÷ 1.1 = <strong>909,091원</strong>, 부가세는 <strong>90,909원</strong>입니다. 합계 110만 원이면 공급가액 100만 원, 부가세 10만 원입니다. 부가세 포함 금액에서 10%를 바로 빼면 90만 원이 나와 틀리므로 반드시 1.1로 나누세요.</p></div>
+</details>
+<details>
+  <summary>간이과세자와 일반과세자는 어떻게 나뉘나요?</summary>
+  <div class="ans"><p>직전 연도 공급대가 합계액이 <strong>1억 400만 원 미만</strong>인 개인사업자가 간이과세자입니다. 부동산임대업·과세유흥장소는 4,800만 원 미만입니다. 기준을 넘으면 그 다음 해 7월 1일부터 일반과세자로 바뀝니다. 법인과 일부 업종은 매출과 무관하게 일반과세자입니다.</p></div>
+</details>
+<details>
+  <summary>부가가치세 신고·납부 기한은 언제인가요?</summary>
+  <div class="ans"><p>개인 일반과세자는 1기(1~6월)분을 7월 25일, 2기(7~12월)분을 다음 해 1월 25일까지 신고·납부합니다. 간이과세자는 다음 해 1월 25일까지 한 번 신고합니다. 법인은 4월·7월·10월·다음 해 1월 25일까지 신고합니다. 기한이 주말·공휴일이면 다음 영업일까지 연장됩니다.</p></div>
+</details>
+<details>
+  <summary>면세와 영세율은 어떻게 다른가요?</summary>
+  <div class="ans"><p><strong>면세</strong>는 부가세를 받지 않는 거래로, 매출에 대한 세금계산서를 발급하지 않고 매입세액도 공제하지 못합니다. <strong>영세율(0%)</strong>은 세율이 0%지만 과세 거래로 분류되어 세금계산서를 발급할 수 있고 매입세액을 공제·환급받을 수 있습니다. 수출 등이 영세율에 해당합니다.</p></div>
+</details>
+    </div>
+  </div>
+</section>
+
+<section id="related">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>함께 쓰면 좋은 계산기</h2>
+      <p>숫자를 확인한 뒤 이어서 계산할 수 있는 도구입니다.</p>
+    </div>
+    <div class="rel-grid">
+<a class="rel-card" href="../salary-take-home/"><span class="tag">일자리 · 급여</span><strong>연봉 실수령액 계산기</strong><span>2026년 4대보험 요율(국민연금 4.75%·건강보험 3.595%·고용보험 0.9%)과 근로소득세를 반영해 월 실수령액을 계산합니다.</span></a>
+<a class="rel-card" href="../deposit-interest/"><span class="tag">세금 · 금융</span><strong>예금·적금 계산기</strong><span>예금·적금의 세전 이자와 15.4% 이자소득세를 빼고 만기 수령액을 계산합니다. 단리·월 복리·비과세 선택.</span></a>
+<a class="rel-card" href="../loan-interest/"><span class="tag">세금 · 금융</span><strong>대출 이자 계산기</strong><span>원리금균등·원금균등·만기일시 상환 방식별 월 상환액과 총 이자, 연차별 상환 계획을 계산합니다.</span></a>
+<a class="rel-card" href="../median-income/"><span class="tag">세금 · 금융</span><strong>기준 중위소득 계산기</strong><span>2026년·2027년 가구원 수별 기준 중위소득 100%와 32·40·48·50·60·80·120·150% 금액, 내 소득의 중위 %를 계산합니다.</span></a>
+    </div>
+    <a class="more-link" href="../">생활 계산기 12종 전체 보기 →</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="blog-band">
+      <h2>90초 스피드경제 — 함께 읽으면 좋은 글</h2>
+      <p>계산기에 넣은 기준과 제도의 근거를 블로그에서 표와 예시로 풀어 두었습니다. 1호점과 2·3호점의 관련 글입니다.</p>
+      <ul class="band-posts">
+<li><a href="https://90speedeconomy.tistory.com/317" target="_blank" rel="noopener"><strong>노란우산공제 600만원 소득공제, 중도해지 땐 16.5%+건보료</strong><span>절세</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/319" target="_blank" rel="noopener"><strong>예금자보호 1억원, 한 은행에 2억 넣으면 1억은 보호 밖</strong><span>재테크</span></a></li>
+<li><a href="https://autonote365.tistory.com/11" target="_blank" rel="noopener"><strong>중고차 취득세 7%, 자동차세 일할 계산과 폐차 환급금</strong><span>3호점 · 자동차</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/323" target="_blank" rel="noopener"><strong>주택청약종합저축 소득공제 300만원 한도, 무주택확인서와 추징 6% 기준</strong><span>절세</span></a></li>
+      </ul>
+      <a class="btn" href="https://90speedeconomy.tistory.com/" target="_blank" rel="noopener">90초 스피드경제 블로그 전체 보기 →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">90초 무료 도구방 · 생활 계산기</p>
+    <p class="footer-disclaimer">
+      이 계산기는 공개된 법령·고시·공식 안내를 바탕으로 한 참고용 도구입니다. 실제 지급액·세액·수수료는 개인의 소득·재산·근로조건과 기관의 최종 심사에 따라 달라질 수 있으므로, 신청·신고·계약 전에 담당 기관이나 전문가에게 확인하시기 바랍니다. 입력값은 서버에 저장되지 않습니다.
+    </p>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../">생활 계산기 전체</a>
+      <span class="sep">·</span>
+      <a href="../../">90초 무료 도구방</a>
+      <span class="sep">·</span>
+      <a href="../../stock-calc/">주식·ETF 계산기</a>
+      <span class="sep">·</span>
+      <a href="../../blogger-tools/">블로그 썸네일·비교표</a>
+      <span class="sep">·</span>
+      <a href="../../hk-macau-calc/">홍콩·마카오 경비 계산기</a>
+      <span class="sep">·</span>
+      <a href="../../coupang-deals/">오늘의 쿠팡 꿀템·특가</a>
+      <span class="sep">·</span>
+      <a href="../../privacy.html">개인정보처리방침 및 광고 고지</a>
+      <span class="sep">·</span>
+      <a href="https://90speedeconomy.tistory.com" target="_blank" rel="noopener">블로그</a>
+    </nav>
+    <p class="copyright">© 2026 90초 무료 도구방 · 90초 스피드경제</p>
+  </div>
+</footer>
+
+<script src="../assets/calc.js?v=20261226"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = C.$, num = C.num, fmt = C.fmt, won = C.won, clamp = C.clamp, floor10 = C.floor10,
+      on = C.on, set = C.set, setHTML = C.setHTML, val = C.val,
+      parseDate = C.parseDate, days = C.days, addMonths = C.addMonths, iso = C.iso;
+
+
+function calcVat() {
+  var mode = val('vat-base') || 'supply';
+  var amount = Math.max(0, num('vat-amount', 0));
+  var rate = num('vat-rate', 10);
+
+  var supply, tax, total;
+  if (rate === 0) {
+    supply = amount; tax = 0; total = amount;
+  } else if (mode === 'supply') {
+    supply = Math.round(amount);
+    tax = Math.round(supply * rate / 100);
+    total = supply + tax;
+  } else if (mode === 'total') {
+    total = Math.round(amount);
+    supply = Math.round(total / (1 + rate / 100));
+    tax = total - supply;
+  } else {
+    tax = Math.round(amount);
+    supply = Math.round(tax / (rate / 100));
+    total = supply + tax;
+  }
+
+  var labels = { supply: '공급가액 (부가세 별도)', total: '합계금액 (부가세 포함)', tax: '부가가치세' };
+  var names = { supply: '공급가액', total: '합계금액(부가세 포함)', tax: '부가가치세' };
+  set('vat-amount-label', labels[mode]);
+  set('vat-out', fmt(tax) + '원');
+  set('vat-sub', names[mode] + ' ' + fmt(amount) + '원 입력 · 세율 ' + rate + '% → 공급가액 ' + fmt(supply) + '원 + 부가세 ' + fmt(tax) + '원');
+  set('vat-supply', fmt(supply) + '원');
+  set('vat-tax', fmt(tax) + '원');
+  set('vat-total', fmt(total) + '원');
+  set('vat-r', rate + '%');
+  set('vat-mode2', names[mode]);
+  set('vat-s2', fmt(supply) + '원');
+  set('vat-t2', fmt(tax) + '원');
+  set('vat-m2', fmt(total) + '원');
+
+  var w = document.getElementById('vat-warn');
+  if (rate === 0) {
+    w.innerHTML = '<strong>세율 0%는 면세와 영세율 두 가지입니다.</strong> 면세는 부가세를 받지 않고 매입세액도 공제하지 못하며, 영세율(0%)은 세금계산서를 발급하고 매입세액을 공제받을 수 있습니다. 어떤 거래인지에 따라 세금계산서 발급·신고 의무가 달라집니다.';
+  } else if (mode === 'total') {
+    w.innerHTML = '<strong>부가세 포함 금액에서 10%를 빼면 틀립니다.</strong> 합계금액 ÷ 1.1이 공급가액입니다. 예를 들어 110만 원이면 공급가액 100만 원·부가세 10만 원, 100만 원이면 공급가액 909,091원·부가세 90,909원입니다.';
+  } else if (mode === 'supply') {
+    w.innerHTML = '<strong>부가세 별도 금액에 10%를 더합니다.</strong> 공급가액 100만 원이면 부가세 10만 원, 합계 110만 원입니다. 견적서에는 공급가액·세액·합계금액을 나눠 적으면 분쟁이 줄어듭니다.';
+  } else {
+    w.innerHTML = '<strong>부가세만 입력한 경우입니다.</strong> 공급가액 = 부가세 ÷ 0.1, 합계 = 공급가액 + 부가세입니다. 원 단위 반올림 때문에 실제 세금계산서와 1~2원 차이가 날 수 있습니다.';
+  }
+}
+on(['vat-base','vat-amount','vat-rate'], calcVat);
+
+})();
+</script>
+</body>
+</html>

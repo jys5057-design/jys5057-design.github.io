@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>근로장려금 계산기 2026·2027 — 가구별 최대 165만·285만·330만, 자가진단 | 90초 무료 도구방</title>
+<meta name="description" content="가구 유형(단독·홑벌이·맞벌이)과 총급여액·재산을 넣으면 근로장려금 예상액을 자가진단합니다. 2026년 귀속(최대 165·285·330만 원)과 2027년 개정 기준(최대 180·310·360만 원·소득요건 2,600·3,700·5,200만 원)을 모두 계산합니다.">
+<meta name="keywords" content="근로장려금 계산기, 근로장려금 자가진단, 2026 근로장려금, 2027 근로장려금 개정, 최대 165만 285만 330만, 180만 310만 360만, 근로장려금 소득요건, 재산 2.4억, 1.7억 50%, 점증 평탄 점감">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="90초 무료 도구방">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://jys5057-design.github.io/calc/earned-income-credit/">
+<meta name="google-adsense-account" content="ca-pub-7442460095710796">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4bd8'/%3E%3Cpath d='M18 40h8V26h-8zm14 0h8V18h-8zm14 0h8v-9h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="90초 무료 도구방">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="근로장려금 계산기 — 2026·2027 가구별 예상 지급액 자가진단">
+<meta property="og:description" content="가구 유형·총급여액·재산을 넣으면 근로장려금 예상 지급액과 지급률을 바로 계산합니다.">
+<meta property="og:url" content="https://jys5057-design.github.io/calc/earned-income-credit/">
+<meta property="og:image" content="https://jys5057-design.github.io/calc/earned-income-credit/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="근로장려금 자가진단 계산기 무료 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="근로장려금 계산기 — 2026·2027 가구별 예상 지급액 자가진단">
+<meta name="twitter:description" content="가구 유형·총급여액·재산을 넣으면 근로장려금 예상 지급액과 지급률을 바로 계산합니다.">
+<meta name="twitter:image" content="https://jys5057-design.github.io/calc/earned-income-credit/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "근로장려금 자가진단 계산기",
+  "url": "https://jys5057-design.github.io/calc/earned-income-credit/",
+  "description": "가구 유형(단독·홑벌이·맞벌이)과 총급여액·재산을 넣으면 근로장려금 예상액을 자가진단합니다. 2026년 귀속(최대 165·285·330만 원)과 2027년 개정 기준(최대 180·310·360만 원·소득요건 2,600·3,700·5,200만 원)을 모두 계산합니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (웹 브라우저)",
+  "browserRequirements": "JavaScript",
+  "inLanguage": "ko-KR",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-26",
+  "featureList": [
+    "2026년 귀속(현행)·2027년 귀속(개정) 기준 비교",
+    "가구 유형별 점증·평탄·점감 금액 계산",
+    "재산 1.7억·2.4억 기준 감액 반영",
+    "신청 시기·자녀장려금 안내"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "90초 스피드경제",
+    "url": "https://90speedeconomy.tistory.com"
+  },
+  "mainEntityOfPage": "https://jys5057-design.github.io/calc/earned-income-credit/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 귀속 근로장려금 최대 지급액은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "단독가구 165만 원, 홑벌이 285만 원, 맞벌이 330만 원입니다. 2027년 5월에 정기 신청하는 2026년 소득분이 현행 기준입니다. 2027년 소득분부터는 단독 180만, 홑벌이 310만, 맞벌이 360만 원으로 올라갑니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년부터 달라지는 점은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "소득 기준이 단독 2,600만 원, 홑벌이 3,700만 원, 맞벌이 5,200만 원 미만으로 넓어지고, 최대 지급액이 180만·310만·360만 원으로 인상됩니다. 맞벌이 최대 지급 구간도 1,700만 원에서 1,800만 원으로 확대됩니다. 2027년 9월 반기 신청분부터 적용됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "재산이 많으면 근로장려금을 못 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "가구원 전체 재산 합계액이 2억 4,000만 원 이상이면 대상이 아닙니다. 1억 7,000만 원 이상 2억 4,000만 원 미만이면 산정액의 50%만 지급됩니다. 재산에는 주택·토지·건물·예금·주식·자동차·전세금 등이 포함되고 부채는 차감하지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "자녀장려금은 따로 신청해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "근로장려금과 자녀장려금은 신청서가 같아 함께 신청할 수 있습니다. 자녀장려금은 18세 미만 부양자녀가 있는 홑벌이·맞벌이 가구로서 부부합산 총소득 7,000만 원 미만이면 받을 수 있고, 자녀 1명당 최소 50만 원·최대 100만 원입니다. 연말정산에서 자녀세액공제를 받은 경우에는 차감됩니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "90초 무료 도구방",
+      "item": "https://jys5057-design.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "생활 계산기",
+      "item": "https://jys5057-design.github.io/calc/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "근로장려금 자가진단 계산기",
+      "item": "https://jys5057-design.github.io/calc/earned-income-credit/"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/calc.css?v=20261226">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">90</span>
+      <span class="brand-text">
+        <strong>90초 생활계산기</strong>
+        <small>무료 · 회원가입 없음 · 서버 저장 없음</small>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="주요 메뉴">
+      <a href="../">계산기 전체</a>
+      <a href="#calc">계산하기</a>
+      <a href="#guide">계산 방법</a>
+      <a href="#faq">FAQ</a>
+      <a href="../../">도구방</a>
+      <a class="is-cta" href="#calc">바로 계산</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumb wrap" aria-label="위치">
+  <a href="../../">90초 무료 도구방</a> › <a href="../">생활 계산기</a> › <span>근로장려금 자가진단 계산기</span>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">국세청 근로장려금 · 2026년 귀속(2027 신청) / 2027 개정</p>
+    <h1>근로장려금 자가진단 계산기<br><span class="accent">단독 165만·홑벌이 285만·맞벌이 330만</span></h1>
+    <p class="lede">일은 하지만 소득이 적은 가구에 국세청이 주는 근로장려금은 가구 유형과 총급여액에 따라 금액이 달라집니다. 내년 5월에 신청하는 <strong>2026년 귀속</strong>은 현행 기준(최대 165·285·330만 원), <strong>2027년 귀속</strong>부터는 개정 기준(최대 180·310·360만 원)이 적용됩니다. 내 숫자로 얼마를 받을 수 있는지 계산해 보세요.</p>
+    <ul class="hero-points"><li>2026·2027년 귀속 기준 모두 지원</li><li>점증·평탄·점감 구간 자동 반영</li><li>재산 1.7억 이상 50% 감액</li><li>신청 시기·자녀장려금 안내</li></ul>
+  </div>
+</div>
+
+<section id="calc">
+  <div class="wrap">
+    <div class="calc-grid">
+      <div class="panel inputs">
+        <h2>값 입력</h2>
+        <p class="hint">총급여액 등은 부부합산 근로소득(총급여)에 사업소득(수입 × 업종별 조정률)·종교인소득을 더한 금액입니다. 근로자라면 연간 총급여(세전)를 넣으세요.</p>
+        
+<div class="field">
+  <label for="ec-year">귀속 연도 (소득 발생 연도)</label>
+  <div class="input-wrap"><select id="ec-year">
+    <option value="2026">2026년 귀속 — 2027년 5월 신청 (현행: 최대 165·285·330만)</option>
+    <option value="2027">2027년 귀속 — 2028년 5월 신청 (개정: 최대 180·310·360만)</option>
+  </select></div>
+</div>
+<div class="field">
+  <label for="ec-type">가구 유형</label>
+  <div class="input-wrap"><select id="ec-type">
+    <option value="single">단독가구 — 배우자·부양자녀·70세 이상 직계존속 없음</option>
+    <option value="singleEarner">홑벌이가구 — 배우자 소득 300만 미만 또는 배우자 없이 부양자녀·직계존속</option>
+    <option value="dual">맞벌이가구 — 부부 각각 총급여액 등 300만 원 이상</option>
+  </select></div>
+</div>
+<div class="field">
+  <label for="ec-income">총급여액 등 (부부합산)</label>
+  <div class="input-wrap"><input id="ec-income" type="number" inputmode="numeric" min="0" step="10" value="1200"><span class="unit">만원</span></div>
+  <p class="help">예: 연 1,200만 원 → 1200. 사업소득은 수입 × 업종별 조정률을 넣으세요.</p>
+</div>
+<div class="field">
+  <label for="ec-property">가구원 재산 합계액 (선택)</label>
+  <div class="input-wrap"><input id="ec-property" type="number" inputmode="numeric" min="0" step="100" value="0"><span class="unit">만원</span></div>
+  <p class="help">2억 4,000만 원(24000) 미만이어야 대상. 1억 7,000만 원(17000) 이상은 50%만 지급</p>
+</div>
+
+      </div>
+      <div class="panel result" aria-live="polite">
+        <h2>계산 결과</h2>
+        <p class="hint">국세청 산정표(시행령 별표 11)를 바탕으로 한 추정액입니다. 최종 지급액은 소득·재산 심사 결과에 따라 달라집니다.</p>
+        
+<div class="result-main">
+  <span class="result-label">예상 근로장려금 (연간)</span>
+  <strong id="ec-out">0<small>원</small></strong>
+  <p class="sub" id="ec-sub"></p>
+</div>
+<div class="result-sub">
+  <div><span>적용 구간</span><strong id="ec-band">-</strong></div>
+  <div><span>산정액 (감액 전)</span><strong id="ec-raw">0원</strong></div>
+  <div><span>재산 감액</span><strong id="ec-factor">100%</strong></div>
+  <div><span>가구 최대 지급액</span><strong id="ec-max">0원</strong></div>
+</div>
+<table class="brk">
+  <tbody>
+    <tr><td>귀속 연도</td><td id="ec-y2">2026년</td></tr>
+    <tr><td>가구 유형</td><td id="ec-t2">단독가구</td></tr>
+    <tr><td>총급여액 등</td><td id="ec-i2">0원</td></tr>
+    <tr><td>소득 기준금액</td><td id="ec-th">0원</td></tr>
+    <tr><td>구간 (점증 / 평탄 / 점감)</td><td id="ec-b2">-</td></tr>
+    <tr><td>재산 합계액 / 지급 비율</td><td id="ec-p2">0원 / 100%</td></tr>
+    <tr class="total"><td>예상 근로장려금</td><td id="ec-out2">0원</td></tr>
+  </tbody>
+</table>
+<div class="warn-box" id="ec-warn"></div>
+
+      </div>
+    </div>
+    <p class="privacy-line">입력한 값은 서버로 전송되지 않고 이 브라우저 안에서만 계산합니다. · 기준일 2026-12-26</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="ad-slot" data-ad="calc-mid"><!-- AdSense 광고 코드 --></div>
+</div>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="prose">
+      
+<h2>근로장려금 제도와 2026·2027년 변경</h2>
+<p>근로장려금은 일은 하지만 소득이 적은 근로자·사업자(전문직 제외) 가구에 국세청이 지급하는 근로연계형 소득지원금입니다. 가구 유형과 부부합산 총소득, 가구원 전체의 재산 합계액으로 자격을 판정합니다.</p>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>가구 유형</th><th>2026년 귀속 (2027년 신청)</th><th>2027년 귀속 개정 (2028년 신청)</th></tr></thead>
+<tbody>
+<tr><td>단독</td><td>총소득 2,200만 원 미만 · 최대 <strong>165만 원</strong></td><td>총소득 2,600만 원 미만 · 최대 <strong>180만 원</strong></td></tr>
+<tr><td>홑벌이</td><td>총소득 3,200만 원 미만 · 최대 <strong>285만 원</strong></td><td>총소득 3,700만 원 미만 · 최대 <strong>310만 원</strong></td></tr>
+<tr><td>맞벌이</td><td>총소득 4,400만 원 미만 · 최대 <strong>330만 원</strong></td><td>총소득 5,200만 원 미만 · 최대 <strong>360만 원</strong></td></tr>
+<tr><td>재산</td><td colspan="2">가구원 전체 재산 2억 4,000만 원 미만. 1억 7,000만 원 이상은 50%만 지급(부채 차감 안 함)</td></tr>
+</tbody></table></div>
+<p class="table-note">2027년 귀속 개정은 2026년 12월 2일 국회 본회의 통과(12월 22일 공포)된 조세특례제한법 개정안으로, 2027년 9월 반기 신청분부터 적용됩니다. 2027년 3월·5월 신청은 2026년 소득분이라 현행 기준을 따릅니다.</p>
+<h3>금액이 정해지는 구조(점증·평탄·점감)</h3>
+<div class="formula">점증 구간: 총급여액 등 × (최대금액 ÷ 점증 구간 상한)<br>평탄 구간: 최대금액<br>점감 구간: 최대금액 − (총급여액 등 − 평탄 구간 끝) × (최대금액 ÷ (소득기준 − 평탄 구간 끝))</div>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>가구 유형</th><th>점증 구간</th><th>평탄(최대) 구간</th><th>점감 구간 (끝 = 소득기준)</th></tr></thead>
+<tbody>
+<tr><td>단독</td><td>400만 원 미만</td><td>400만~900만 원</td><td>900만~2,200만 원</td></tr>
+<tr><td>홑벌이</td><td>700만 원 미만</td><td>700만~1,400만 원</td><td>1,400만~3,200만 원</td></tr>
+<tr><td>맞벌이</td><td>800만 원 미만</td><td>800만~1,700만 원 (2027년 개정 1,800만)</td><td>1,700만~4,400만 원</td></tr>
+</tbody></table></div>
+<p>실제 지급액은 시행령 별표 11의 산정표(10만 원 단위 구간)로 정해지므로 산식으로 계산한 값과 수천 원 차이가 날 수 있습니다. 이 계산기는 산정표의 구간·반올림 방식을 반영해 계산합니다.</p>
+<h3>가구 유형 구분</h3>
+<ul>
+<li><strong>단독가구</strong>: 배우자, 부양자녀(18세 미만), 70세 이상 직계존속이 모두 없는 가구</li>
+<li><strong>홑벌이가구</strong>: 배우자의 총급여액 등이 300만 원 미만이거나, 배우자가 없어도 부양자녀·소득·동거 요건을 갖춘 70세 이상 직계존속이 있는 가구</li>
+<li><strong>맞벌이가구</strong>: 신청인과 배우자 각각의 총급여액 등이 300만 원 이상인 가구</li>
+</ul>
+<h3>신청 시기와 자녀장려금</h3>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>신청</th><th>대상 소득</th><th>적용 기준</th></tr></thead>
+<tbody>
+<tr><td>2027년 3월 1~15일 (반기)</td><td>2026년 하반기</td><td>현행 기준</td></tr>
+<tr><td>2027년 5월 1~31일 (정기)</td><td>2026년 한 해</td><td>현행 기준</td></tr>
+<tr><td>2027년 9월 1~15일 (반기)</td><td>2027년 상반기</td><td>개정 기준</td></tr>
+<tr><td>2028년 5월 (정기)</td><td>2027년 한 해</td><td>개정 기준</td></tr>
+</tbody></table></div>
+<p><strong>자녀장려금</strong>은 18세 미만 부양자녀가 있는 홑벌이·맞벌이 가구로서 부부합산 총소득 7,000만 원 미만이면 받을 수 있습니다. 자녀 1명당 최소 50만 원, 최대 100만 원입니다(재산 기준은 근로장려금과 같음). 정기 신청기한을 지나 12월 1일까지 신청하면 5% 감액된 95%만 지급합니다.</p>
+
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>자주 묻는 질문</h2>
+      <p>근로장려금 자가진단 계산기에서 가장 많이 헷갈리는 질문만 모았습니다.</p>
+    </div>
+    <div class="faq">
+<details open>
+  <summary>2026년 귀속 근로장려금 최대 지급액은 얼마인가요?</summary>
+  <div class="ans"><p>단독가구 <strong>165만 원</strong>, 홑벌이 <strong>285만 원</strong>, 맞벌이 <strong>330만 원</strong>입니다. 2027년 5월에 정기 신청하는 2026년 소득분이 현행 기준입니다. 2027년 소득분부터는 단독 180만, 홑벌이 310만, 맞벌이 360만 원으로 올라갑니다.</p></div>
+</details>
+<details>
+  <summary>2027년부터 달라지는 점은 무엇인가요?</summary>
+  <div class="ans"><p>소득 기준이 단독 2,600만 원, 홑벌이 3,700만 원, 맞벌이 5,200만 원 미만으로 넓어지고, 최대 지급액이 180만·310만·360만 원으로 인상됩니다. 맞벌이 최대 지급 구간도 1,700만 원에서 1,800만 원으로 확대됩니다. 2027년 9월 반기 신청분부터 적용됩니다.</p></div>
+</details>
+<details>
+  <summary>재산이 많으면 근로장려금을 못 받나요?</summary>
+  <div class="ans"><p>가구원 전체 재산 합계액이 <strong>2억 4,000만 원 이상</strong>이면 대상이 아닙니다. 1억 7,000만 원 이상 2억 4,000만 원 미만이면 산정액의 50%만 지급됩니다. 재산에는 주택·토지·건물·예금·주식·자동차·전세금 등이 포함되고 부채는 차감하지 않습니다.</p></div>
+</details>
+<details>
+  <summary>자녀장려금은 따로 신청해야 하나요?</summary>
+  <div class="ans"><p>근로장려금과 자녀장려금은 신청서가 같아 함께 신청할 수 있습니다. 자녀장려금은 18세 미만 부양자녀가 있는 홑벌이·맞벌이 가구로서 부부합산 총소득 7,000만 원 미만이면 받을 수 있고, 자녀 1명당 최소 50만 원·최대 100만 원입니다. 연말정산에서 자녀세액공제를 받은 경우에는 차감됩니다.</p></div>
+</details>
+    </div>
+  </div>
+</section>
+
+<section id="related">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>함께 쓰면 좋은 계산기</h2>
+      <p>숫자를 확인한 뒤 이어서 계산할 수 있는 도구입니다.</p>
+    </div>
+    <div class="rel-grid">
+<a class="rel-card" href="../median-income/"><span class="tag">세금 · 금융</span><strong>기준 중위소득 계산기</strong><span>2026년·2027년 가구원 수별 기준 중위소득 100%와 32·40·48·50·60·80·120·150% 금액, 내 소득의 중위 %를 계산합니다.</span></a>
+<a class="rel-card" href="../salary-take-home/"><span class="tag">일자리 · 급여</span><strong>연봉 실수령액 계산기</strong><span>2026년 4대보험 요율(국민연금 4.75%·건강보험 3.595%·고용보험 0.9%)과 근로소득세를 반영해 월 실수령액을 계산합니다.</span></a>
+<a class="rel-card" href="../unemployment-benefit/"><span class="tag">일자리 · 급여</span><strong>실업급여 계산기</strong><span>2026년 이직 기준 1일 상한 68,100원·하한 66,048원으로 구직급여 일액과 소정급여일수, 총 예상 수령액을 계산합니다.</span></a>
+<a class="rel-card" href="../minimum-wage/"><span class="tag">일자리 · 급여</span><strong>최저임금 월급 계산기</strong><span>2026년 10,320원·2027년 10,700원 최저시급으로 주휴 포함 월급과 연봉, 수습 90%를 계산합니다.</span></a>
+    </div>
+    <a class="more-link" href="../">생활 계산기 12종 전체 보기 →</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="blog-band">
+      <h2>90초 스피드경제 — 함께 읽으면 좋은 글</h2>
+      <p>계산기에 넣은 기준과 제도의 근거를 블로그에서 표와 예시로 풀어 두었습니다. 1호점과 2·3호점의 관련 글입니다.</p>
+      <ul class="band-posts">
+<li><a href="https://90speedeconomy.tistory.com/342" target="_blank" rel="noopener"><strong>아이맞이지원금 2027년 1월생부터, 첫째 1,000만·셋째 1,500만</strong><span>지원금</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/322" target="_blank" rel="noopener"><strong>부양가족 인적공제 소득 100만원 기준, 500만원 차이와 실수 4가지</strong><span>연말정산</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/338" target="_blank" rel="noopener"><strong>2027년 대중교통 소득공제 폐지, 월세 1,400만·부양가족 300만</strong><span>연말정산</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/319" target="_blank" rel="noopener"><strong>예금자보호 1억원, 한 은행에 2억 넣으면 1억은 보호 밖</strong><span>재테크</span></a></li>
+      </ul>
+      <a class="btn" href="https://90speedeconomy.tistory.com/" target="_blank" rel="noopener">90초 스피드경제 블로그 전체 보기 →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">90초 무료 도구방 · 생활 계산기</p>
+    <p class="footer-disclaimer">
+      이 계산기는 공개된 법령·고시·공식 안내를 바탕으로 한 참고용 도구입니다. 실제 지급액·세액·수수료는 개인의 소득·재산·근로조건과 기관의 최종 심사에 따라 달라질 수 있으므로, 신청·신고·계약 전에 담당 기관이나 전문가에게 확인하시기 바랍니다. 입력값은 서버에 저장되지 않습니다.
+    </p>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../">생활 계산기 전체</a>
+      <span class="sep">·</span>
+      <a href="../../">90초 무료 도구방</a>
+      <span class="sep">·</span>
+      <a href="../../stock-calc/">주식·ETF 계산기</a>
+      <span class="sep">·</span>
+      <a href="../../blogger-tools/">블로그 썸네일·비교표</a>
+      <span class="sep">·</span>
+      <a href="../../hk-macau-calc/">홍콩·마카오 경비 계산기</a>
+      <span class="sep">·</span>
+      <a href="../../coupang-deals/">오늘의 쿠팡 꿀템·특가</a>
+      <span class="sep">·</span>
+      <a href="../../privacy.html">개인정보처리방침 및 광고 고지</a>
+      <span class="sep">·</span>
+      <a href="https://90speedeconomy.tistory.com" target="_blank" rel="noopener">블로그</a>
+    </nav>
+    <p class="copyright">© 2026 90초 무료 도구방 · 90초 스피드경제</p>
+  </div>
+</footer>
+
+<script src="../assets/calc.js?v=20261226"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = C.$, num = C.num, fmt = C.fmt, won = C.won, clamp = C.clamp, floor10 = C.floor10,
+      on = C.on, set = C.set, setHTML = C.setHTML, val = C.val,
+      parseDate = C.parseDate, days = C.days, addMonths = C.addMonths, iso = C.iso;
+
+
+var EC = {
+  '2026': {
+    single:     { max: 1650000, threshold: 22000000, phaseIn: 4000000, flatEnd: 9000000 },
+    singleEarner:{ max: 2850000, threshold: 32000000, phaseIn: 7000000, flatEnd: 14000000 },
+    dual:       { max: 3300000, threshold: 44000000, phaseIn: 8000000, flatEnd: 17000000 }
+  },
+  '2027': {
+    single:     { max: 1800000, threshold: 26000000, phaseIn: 4000000, flatEnd: 9000000 },
+    singleEarner:{ max: 3100000, threshold: 37000000, phaseIn: 7000000, flatEnd: 14000000 },
+    dual:       { max: 3600000, threshold: 52000000, phaseIn: 8000000, flatEnd: 18000000 }
+  }
+};
+function calcEc() {
+  var year = val('ec-year') || '2026';
+  var type = val('ec-type') || 'single';
+  var income = Math.max(0, num('ec-income', 0) * 10000);
+  var prop = Math.max(0, num('ec-property', 0) * 10000);
+  var cfg = EC[year][type];
+  var names = { single: '단독가구', singleEarner: '홑벌이가구', dual: '맞벌이가구' };
+
+  var band = '-', raw = 0, note = '';
+  if (prop >= 240000000) {
+    raw = 0; band = '재산 기준 초과';
+    note = '<strong>재산 기준(2억 4,000만 원)을 넘어 대상이 아닙니다.</strong> 재산 합계액은 주택·토지·건물·예금·주식·자동차·전세금 등을 합친 금액이며 부채는 차감하지 않습니다.';
+  } else if (income <= 0) {
+    raw = 0; band = '소득 없음';
+    note = '<strong>소득이 입력되지 않았습니다.</strong> 2026년 귀속부터는 총소득 4만 원 미만은 산정표 구간이 없어 지급 대상이 아닙니다.';
+  } else if (income >= cfg.threshold) {
+    raw = 0; band = '소득 기준 초과';
+    note = '<strong>소득 기준금액(' + fmt(cfg.threshold) + '원) 이상이라 대상이 아닙니다.</strong> ' + year + '년 ' + names[type] + ' 기준입니다. 사업소득은 수입 전체가 아니라 업종별 조정률을 곱한 금액으로 판단하므로, 매출이 많아도 조정 후 금액이 기준보다 낮을 수 있습니다.';
+  } else {
+    if (income < cfg.phaseIn) {
+      band = '점증 구간';
+      var upper = Math.min(cfg.phaseIn, (Math.floor(income / 100000) + 1) * 100000);
+      raw = Math.ceil(cfg.max * upper / cfg.phaseIn / 1000) * 1000;
+      if (raw < 100000) raw = 100000;
+    } else if (income <= cfg.flatEnd) {
+      band = '평탄 구간 (최대)';
+      raw = cfg.max;
+    } else {
+      band = '점감 구간';
+      var lower = Math.floor(income / 100000) * 100000;
+      raw = Math.ceil(cfg.max * (cfg.threshold - lower) / (cfg.threshold - cfg.flatEnd) / 1000) * 1000;
+      if (raw < 0) raw = 0;
+      if (raw > 0 && raw < 30000) raw = 30000;
+    }
+    if (raw < 15000) raw = 0;
+  }
+  var factor = prop >= 170000000 ? 0.5 : 1;
+  var finalAmt = Math.round(raw * factor);
+
+  set('ec-out', fmt(finalAmt) + '원');
+  set('ec-sub', year + '년 귀속 · ' + names[type] + ' · ' + band + (factor === 0.5 ? ' · 재산 1.7억 이상 50%' : ''));
+  set('ec-band', band);
+  set('ec-raw', fmt(raw) + '원');
+  set('ec-factor', (factor * 100) + '%');
+  set('ec-max', fmt(cfg.max) + '원');
+  set('ec-y2', year + '년 귀속 (' + (year === '2026' ? '2027년 5월 정기신청' : '2028년 5월 정기신청') + ')');
+  set('ec-t2', names[type]);
+  set('ec-i2', fmt(income) + '원');
+  set('ec-th', fmt(cfg.threshold) + '원');
+  set('ec-b2', band);
+  set('ec-p2', fmt(prop) + '원 / ' + (factor * 100) + '%');
+  set('ec-out2', fmt(finalAmt) + '원');
+
+  var w = document.getElementById('ec-warn');
+  if (note) {
+    w.innerHTML = note;
+  } else if (raw > 0) {
+    var extra = '';
+    if (factor === 0.5) extra = ' 재산이 1억 7,000만 원 이상이라 산정액의 50%만 지급합니다.';
+    if (band === '점감 구간') extra += ' 점감 구간은 소득이 늘수록 금액이 줄어듭니다.';
+    if (year === '2027') extra += ' 2027년 귀속은 2026년 12월 개정 법률(소득요건 2,600·3,700·5,200만, 최대 180·310·360만) 기준이며, 시행령 산정표 개정 전이라 금액이 수천 원 달라질 수 있습니다.';
+    w.innerHTML = '<strong>예상 지급액은 ' + fmt(finalAmt) + '원입니다.</strong>' + extra + ' 최종 금액은 국세청이 소득·재산·가구원 요건을 심사해 정합니다. 자녀장려금(자녀 1인당 50~100만 원)은 별도입니다.';
+  } else {
+    w.innerHTML = '<strong>지급 대상이 아닙니다.</strong> 소득·재산·가구 요건을 다시 확인해 보세요.';
+  }
+}
+on(['ec-year','ec-type','ec-income','ec-property'], calcEc);
+
+})();
+</script>
+</body>
+</html>

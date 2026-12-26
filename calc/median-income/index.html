@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>기준 중위소득 계산기 2026·2027 — 가구원 수별 금액표·내 소득 % 판정 | 90초 무료 도구방</title>
+<meta name="description" content="2026년(1인 2,564,238원·4인 6,494,738원)과 2027년(1인 2,736,042원·4인 6,929,885원) 기준 중위소득을 가구원 수별로 계산합니다. 생계 32%·의료 40%·주거 48%·교육 50% 등 비율별 금액과 내 소득의 중위 %도 보여 줍니다.">
+<meta name="keywords" content="기준 중위소득 계산기, 2026 중위소득, 2027 중위소득, 중위소득 100%, 중위소득 60%, 생계급여 32%, 의료급여 40%, 주거급여 48%, 교육급여 50%, 4인가구 6929885, 1인가구 2736042, 소득인정액">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="90초 무료 도구방">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://jys5057-design.github.io/calc/median-income/">
+<meta name="google-adsense-account" content="ca-pub-7442460095710796">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4bd8'/%3E%3Cpath d='M18 40h8V26h-8zm14 0h8V18h-8zm14 0h8v-9h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="90초 무료 도구방">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="기준 중위소득 계산기 2026·2027 — 가구원 수별 금액표">
+<meta property="og:description" content="2026·2027년 기준 중위소득 100%와 비율별 금액, 내 소득이 몇 %인지 바로 계산합니다.">
+<meta property="og:url" content="https://jys5057-design.github.io/calc/median-income/">
+<meta property="og:image" content="https://jys5057-design.github.io/calc/median-income/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="기준 중위소득 계산기 무료 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="기준 중위소득 계산기 2026·2027 — 가구원 수별 금액표">
+<meta name="twitter:description" content="2026·2027년 기준 중위소득 100%와 비율별 금액, 내 소득이 몇 %인지 바로 계산합니다.">
+<meta name="twitter:image" content="https://jys5057-design.github.io/calc/median-income/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "기준 중위소득 계산기",
+  "url": "https://jys5057-design.github.io/calc/median-income/",
+  "description": "2026년(1인 2,564,238원·4인 6,494,738원)과 2027년(1인 2,736,042원·4인 6,929,885원) 기준 중위소득을 가구원 수별로 계산합니다. 생계 32%·의료 40%·주거 48%·교육 50% 등 비율별 금액과 내 소득의 중위 %도 보여 줍니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (웹 브라우저)",
+  "browserRequirements": "JavaScript",
+  "inLanguage": "ko-KR",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-26",
+  "featureList": [
+    "2026년·2027년 기준 중위소득 고시 반영",
+    "가구원 1~7인과 8인 이상 가산 계산",
+    "32·40·48·50·60·80·120·150·180·200% 금액 표시",
+    "내 월 소득의 중위소득 % 판정"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "90초 스피드경제",
+    "url": "https://90speedeconomy.tistory.com"
+  },
+  "mainEntityOfPage": "https://jys5057-design.github.io/calc/median-income/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 기준 중위소득 4인 가구는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "월 6,494,738원(연 7,793만 6,856원)입니다. 1인 가구는 2,564,238원, 2인 4,199,292원, 3인 5,359,036원입니다. 2027년에는 4인 가구 월 6,929,885원으로 6.70% 오릅니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "기준 중위소득 100%는 무슨 뜻인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "국민 가구소득의 중간값에 해당하는 금액입니다. 복지사업은 이 금액의 몇 % 이하인지로 대상을 가릅니다. 예를 들어 2026년 4인 가구 기준 생계급여는 32%(2,078,316원), 의료급여는 40%(2,597,895원), 주거급여는 48%, 교육급여는 50% 이하입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "내 소득이 중위소득 몇 %인지로 자격이 결정되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 월 소득이 기준 중위소득의 몇 %인지는 참고 기준이고, 실제 수급 자격은 소득인정액(소득평가액 + 재산의 소득환산액)과 사업별 기준으로 결정됩니다. 이 계산기의 판정은 월 소득만으로 본 대략적인 결과입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "8인 이상 가구는 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "7인 가구 금액에 1명 늘어날 때마다 (7인 금액 − 6인 금액)을 더합니다. 2026년은 1인당 959,198원, 2027년은 1,023,464원을 더합니다. 예를 들어 2027년 8인 가구는 10,152,665 + 1,023,464 = 11,176,129원입니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "90초 무료 도구방",
+      "item": "https://jys5057-design.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "생활 계산기",
+      "item": "https://jys5057-design.github.io/calc/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "기준 중위소득 계산기",
+      "item": "https://jys5057-design.github.io/calc/median-income/"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/calc.css?v=20261226">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">90</span>
+      <span class="brand-text">
+        <strong>90초 생활계산기</strong>
+        <small>무료 · 회원가입 없음 · 서버 저장 없음</small>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="주요 메뉴">
+      <a href="../">계산기 전체</a>
+      <a href="#calc">계산하기</a>
+      <a href="#guide">계산 방법</a>
+      <a href="#faq">FAQ</a>
+      <a href="../../">도구방</a>
+      <a class="is-cta" href="#calc">바로 계산</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumb wrap" aria-label="위치">
+  <a href="../../">90초 무료 도구방</a> › <a href="../">생활 계산기</a> › <span>기준 중위소득 계산기</span>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">보건복지부 고시 제2025-135호 · 제2026-157호</p>
+    <h1>기준 중위소득 계산기<br><span class="accent">2026·2027년</span> 가구원 수별 금액과 내 소득 %</h1>
+    <p class="lede">기준 중위소득은 지원금·수급 자격을 가르는 기준선입니다. 생계급여는 중위 32%, 의료급여는 40%, 주거급여는 48%, 교육급여는 50% 이하처럼 사업마다 비율이 다릅니다. 기준 연도와 가구원 수를 고르면 100% 금액과 비율별 금액, 내 소득이 몇 %인지까지 한 번에 나옵니다.</p>
+    <ul class="hero-points"><li>2026년·2027년 고시 반영</li><li>가구원 1~7인 + 8인 이상 공식</li><li>32~200% 비율별 금액 표시</li><li>내 소득의 중위 % 판정</li></ul>
+  </div>
+</div>
+
+<section id="calc">
+  <div class="wrap">
+    <div class="calc-grid">
+      <div class="panel inputs">
+        <h2>값 입력</h2>
+        <p class="hint">가구원 수는 주민등록상 함께 사는 가구원 기준입니다. 내 소득은 월 기준(세전 총소득)으로 넣어 보세요.</p>
+        
+<div class="field-grid">
+  <div class="field">
+    <label for="mi-year">기준 연도</label>
+    <div class="input-wrap"><select id="mi-year">
+      <option value="2026">2026년 (2026.1.1. 시행)</option>
+      <option value="2027">2027년 (2027.1.1. 시행)</option>
+    </select></div>
+  </div>
+  <div class="field">
+    <label for="mi-size">가구원 수</label>
+    <div class="input-wrap"><input id="mi-size" type="number" inputmode="numeric" min="1" max="15" step="1" value="4"><span class="unit">명</span></div>
+    <p class="help">8명 이상은 7인 + 1명당 가산</p>
+  </div>
+</div>
+<div class="field">
+  <label for="mi-income">내 월 소득 (선택 · 중위 % 판정)</label>
+  <div class="input-wrap"><input id="mi-income" type="number" inputmode="numeric" min="0" step="100000" value="0"><span class="unit">원</span></div>
+  <p class="help">가구의 월 소득(세전)을 넣으면 기준 중위소득의 몇 %인지 계산합니다.</p>
+</div>
+
+      </div>
+      <div class="panel result" aria-live="polite">
+        <h2>계산 결과</h2>
+        <p class="hint">월 기준 금액입니다. 연 소득과 비교하려면 12를 곱한 금액과 비교하세요.</p>
+        
+<div class="result-main">
+  <span class="result-label" id="mi-label">기준 중위소득 100% (월)</span>
+  <strong id="mi-out">0<small>원</small></strong>
+  <p class="sub" id="mi-sub"></p>
+</div>
+<div class="result-sub">
+  <div><span>연 환산 (×12)</span><strong id="mi-yearly">0원</strong></div>
+  <div><span>생계급여 32%</span><strong id="mi-32">0원</strong></div>
+  <div><span>의료급여 40%</span><strong id="mi-40">0원</strong></div>
+  <div><span>교육급여 50%</span><strong id="mi-50">0원</strong></div>
+</div>
+<div class="ok-box" id="mi-judge">내 소득을 넣으면 기준 중위소득의 몇 %인지, 어느 사업 기준에 들어가는지 판정합니다.</div>
+<div class="table-scroll" style="margin-top:12px">
+<table class="data" id="mi-table">
+<thead><tr><th>기준</th><th>월 금액</th><th>연 금액</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="warn-box" id="mi-warn"><strong>소득인정액을 확인하세요.</strong> 실제 수급 자격은 단순 월 소득이 아니라 소득평가액에 재산의 소득환산액을 더한 소득인정액으로 판정합니다. 주택·예금·자동차가 있으면 금액이 달라집니다.</div>
+
+      </div>
+    </div>
+    <p class="privacy-line">입력한 값은 서버로 전송되지 않고 이 브라우저 안에서만 계산합니다. · 기준일 2026-12-26</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="ad-slot" data-ad="calc-mid"><!-- AdSense 광고 코드 --></div>
+</div>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="prose">
+      
+<h2>2026·2027년 기준 중위소득 금액표</h2>
+<p>기준 중위소득은 국민 가구소득의 중간값으로, 기초생활보장 급여와 80여 개 복지사업의 선정기준이 됩니다. 2026년은 보건복지부 고시 제2025-135호(2026.1.1. 시행), 2027년은 고시 제2026-157호(2027.1.1. 시행) 기준입니다. 2027년은 모든 가구원 수가 6.70% 올랐습니다.</p>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>가구원 수</th><th>2026년 (월)</th><th>2027년 (월)</th><th>증가액</th></tr></thead>
+<tbody>
+<tr><td>1인</td><td>2,564,238원</td><td>2,736,042원</td><td>171,804원</td></tr>
+<tr><td>2인</td><td>4,199,292원</td><td>4,480,645원</td><td>281,353원</td></tr>
+<tr><td>3인</td><td>5,359,036원</td><td>5,718,091원</td><td>359,055원</td></tr>
+<tr><td>4인</td><td><strong>6,494,738원</strong></td><td><strong>6,929,885원</strong></td><td>435,147원</td></tr>
+<tr><td>5인</td><td>7,556,719원</td><td>8,063,019원</td><td>506,300원</td></tr>
+<tr><td>6인</td><td>8,555,952원</td><td>9,129,201원</td><td>573,249원</td></tr>
+<tr><td>7인</td><td>9,515,150원</td><td>10,152,665원</td><td>637,515원</td></tr>
+</tbody></table></div>
+<p class="table-note">8인 이상은 7인 금액에 (7인 금액 − 6인 금액)을 1명마다 더합니다. 2026년은 959,198원, 2027년은 1,023,464원이 1인당 가산액입니다(8인: 2026년 10,474,348원, 2027년 11,176,129원).</p>
+<h3>기준 중위소득 비율별 활용</h3>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>비율</th><th>활용 예시</th><th>2026년 4인</th><th>2027년 4인</th></tr></thead>
+<tbody>
+<tr><td>32% 이하</td><td>생계급여</td><td>2,078,316원</td><td>2,217,563원</td></tr>
+<tr><td>40% 이하</td><td>의료급여</td><td>2,597,895원</td><td>2,771,954원</td></tr>
+<tr><td>48% 이하</td><td>주거급여</td><td>3,117,474원</td><td>3,326,345원</td></tr>
+<tr><td>50% 이하</td><td>교육급여</td><td>3,247,369원</td><td>3,464,942원</td></tr>
+<tr><td>60% 이하</td><td>국민취업지원제도 등</td><td>3,896,843원</td><td>4,157,931원</td></tr>
+<tr><td>100% 이하</td><td>각종 복지사업 기준</td><td>6,494,738원</td><td>6,929,885원</td></tr>
+<tr><td>150% 이하</td><td>사업별</td><td>9,742,107원</td><td>10,394,827원</td></tr>
+<tr><td>200% 이하</td><td>아이돌봄서비스 등</td><td>12,989,476원</td><td>13,859,770원</td></tr>
+</tbody></table></div>
+<p class="table-note">비율별 금액은 중위소득 × 비율이며 원 미만은 버렸습니다. 실제 선정기준은 사업별 공고문을 확인하세요.</p>
+<h3>소득인정액이란</h3>
+<p>수급 자격을 판정할 때는 월 소득만 보지 않고 <strong>소득인정액 = 소득평가액 + 재산의 소득환산액</strong>을 봅니다. 소득평가액은 실제 소득에서 근로소득공제·가구특성 지출비용을 뺀 값이고, 재산의 소득환산액은 (재산 − 기본재산액 − 부채) × 소득환산율로 계산합니다. 같은 월급이라도 예금·주택·자동차가 있으면 중위 %가 높아질 수 있습니다.</p>
+<h3>언제 새 기준이 적용되나</h3>
+<p>2027년 기준 중위소득은 2027년 1월 1일부터 시행됩니다. 기초생활보장 급여는 1월분부터 새 기준으로 판정하고, 이미 수급 중인 가구도 급여액이 다시 계산됩니다. 다른 복지사업은 사업마다 공고 시점의 기준을 쓰는 경우가 있으므로 신청하려는 사업 공고문에서 '○○년 기준 중위소득'이라는 문구를 먼저 확인하세요.</p>
+
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>자주 묻는 질문</h2>
+      <p>기준 중위소득 계산기에서 가장 많이 헷갈리는 질문만 모았습니다.</p>
+    </div>
+    <div class="faq">
+<details open>
+  <summary>2026년 기준 중위소득 4인 가구는 얼마인가요?</summary>
+  <div class="ans"><p>월 <strong>6,494,738원</strong>(연 7,793만 6,856원)입니다. 1인 가구는 2,564,238원, 2인 4,199,292원, 3인 5,359,036원입니다. 2027년에는 4인 가구 월 6,929,885원으로 6.70% 오릅니다.</p></div>
+</details>
+<details>
+  <summary>기준 중위소득 100%는 무슨 뜻인가요?</summary>
+  <div class="ans"><p>국민 가구소득의 중간값에 해당하는 금액입니다. 복지사업은 이 금액의 몇 % 이하인지로 대상을 가릅니다. 예를 들어 2026년 4인 가구 기준 생계급여는 32%(2,078,316원), 의료급여는 40%(2,597,895원), 주거급여는 48%, 교육급여는 50% 이하입니다.</p></div>
+</details>
+<details>
+  <summary>내 소득이 중위소득 몇 %인지로 자격이 결정되나요?</summary>
+  <div class="ans"><p>아니요. 월 소득이 기준 중위소득의 몇 %인지는 참고 기준이고, 실제 수급 자격은 <strong>소득인정액</strong>(소득평가액 + 재산의 소득환산액)과 사업별 기준으로 결정됩니다. 이 계산기의 판정은 월 소득만으로 본 대략적인 결과입니다.</p></div>
+</details>
+<details>
+  <summary>8인 이상 가구는 어떻게 계산하나요?</summary>
+  <div class="ans"><p>7인 가구 금액에 1명 늘어날 때마다 (7인 금액 − 6인 금액)을 더합니다. 2026년은 1인당 959,198원, 2027년은 1,023,464원을 더합니다. 예를 들어 2027년 8인 가구는 10,152,665 + 1,023,464 = 11,176,129원입니다.</p></div>
+</details>
+    </div>
+  </div>
+</section>
+
+<section id="related">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>함께 쓰면 좋은 계산기</h2>
+      <p>숫자를 확인한 뒤 이어서 계산할 수 있는 도구입니다.</p>
+    </div>
+    <div class="rel-grid">
+<a class="rel-card" href="../earned-income-credit/"><span class="tag">일자리 · 급여</span><strong>근로장려금 자가진단 계산기</strong><span>2026년 귀속(2027년 신청)과 2027년 귀속 개정 기준으로 가구 유형별 근로장려금 예상액과 재산 감액을 계산합니다.</span></a>
+<a class="rel-card" href="../salary-take-home/"><span class="tag">일자리 · 급여</span><strong>연봉 실수령액 계산기</strong><span>2026년 4대보험 요율(국민연금 4.75%·건강보험 3.595%·고용보험 0.9%)과 근로소득세를 반영해 월 실수령액을 계산합니다.</span></a>
+<a class="rel-card" href="../unemployment-benefit/"><span class="tag">일자리 · 급여</span><strong>실업급여 계산기</strong><span>2026년 이직 기준 1일 상한 68,100원·하한 66,048원으로 구직급여 일액과 소정급여일수, 총 예상 수령액을 계산합니다.</span></a>
+<a class="rel-card" href="../jeonse-conversion/"><span class="tag">세금 · 금융</span><strong>전월세 전환율 계산기</strong><span>2026년 11월 기준금리 3.25%+2%로 법정 전환율 5.25%를 적용해 보증금↔월세 전환 금액과 환산보증금을 계산합니다.</span></a>
+    </div>
+    <a class="more-link" href="../">생활 계산기 12종 전체 보기 →</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="blog-band">
+      <h2>90초 스피드경제 — 함께 읽으면 좋은 글</h2>
+      <p>계산기에 넣은 기준과 제도의 근거를 블로그에서 표와 예시로 풀어 두었습니다. 1호점과 2·3호점의 관련 글입니다.</p>
+      <ul class="band-posts">
+<li><a href="https://90speedeconomy.tistory.com/342" target="_blank" rel="noopener"><strong>아이맞이지원금 2027년 1월생부터, 첫째 1,000만·셋째 1,500만</strong><span>지원금</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/338" target="_blank" rel="noopener"><strong>2027년 대중교통 소득공제 폐지, 월세 1,400만·부양가족 300만</strong><span>연말정산</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/322" target="_blank" rel="noopener"><strong>부양가족 인적공제 소득 100만원 기준, 500만원 차이와 실수 4가지</strong><span>연말정산</span></a></li>
+<li><a href="https://90speedeconomy.tistory.com/319" target="_blank" rel="noopener"><strong>예금자보호 1억원, 한 은행에 2억 넣으면 1억은 보호 밖</strong><span>재테크</span></a></li>
+      </ul>
+      <a class="btn" href="https://90speedeconomy.tistory.com/" target="_blank" rel="noopener">90초 스피드경제 블로그 전체 보기 →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">90초 무료 도구방 · 생활 계산기</p>
+    <p class="footer-disclaimer">
+      이 계산기는 공개된 법령·고시·공식 안내를 바탕으로 한 참고용 도구입니다. 실제 지급액·세액·수수료는 개인의 소득·재산·근로조건과 기관의 최종 심사에 따라 달라질 수 있으므로, 신청·신고·계약 전에 담당 기관이나 전문가에게 확인하시기 바랍니다. 입력값은 서버에 저장되지 않습니다.
+    </p>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../">생활 계산기 전체</a>
+      <span class="sep">·</span>
+      <a href="../../">90초 무료 도구방</a>
+      <span class="sep">·</span>
+      <a href="../../stock-calc/">주식·ETF 계산기</a>
+      <span class="sep">·</span>
+      <a href="../../blogger-tools/">블로그 썸네일·비교표</a>
+      <span class="sep">·</span>
+      <a href="../../hk-macau-calc/">홍콩·마카오 경비 계산기</a>
+      <span class="sep">·</span>
+      <a href="../../coupang-deals/">오늘의 쿠팡 꿀템·특가</a>
+      <span class="sep">·</span>
+      <a href="../../privacy.html">개인정보처리방침 및 광고 고지</a>
+      <span class="sep">·</span>
+      <a href="https://90speedeconomy.tistory.com" target="_blank" rel="noopener">블로그</a>
+    </nav>
+    <p class="copyright">© 2026 90초 무료 도구방 · 90초 스피드경제</p>
+  </div>
+</footer>
+
+<script src="../assets/calc.js?v=20261226"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = C.$, num = C.num, fmt = C.fmt, won = C.won, clamp = C.clamp, floor10 = C.floor10,
+      on = C.on, set = C.set, setHTML = C.setHTML, val = C.val,
+      parseDate = C.parseDate, days = C.days, addMonths = C.addMonths, iso = C.iso;
+
+
+var MED = {
+  '2026': { arr: [0, 2564238, 4199292, 5359036, 6494738, 7556719, 8555952, 9515150], inc: 959198 },
+  '2027': { arr: [0, 2736042, 4480645, 5718091, 6929885, 8063019, 9129201, 10152665], inc: 1023464 }
+};
+var PCTS = [32, 40, 48, 50, 60, 70, 80, 100, 120, 150, 180, 200];
+var PLABEL = { 32: '생계급여', 40: '의료급여', 48: '주거급여(참고)', 50: '교육급여', 60: '국민취업·복지 사업', 100: '각종 사업별 기준', 120: '사업별', 150: '사업별', 180: '사업별', 200: '아이돌봄 등' };
+function medAmount(year, n) {
+  var d = MED[year] || MED['2026'];
+  if (n <= 7) return d.arr[n];
+  return d.arr[7] + (n - 7) * d.inc;
+}
+function calcMi() {
+  var year = val('mi-year') || '2026';
+  var n = clamp(Math.round(num('mi-size', 4)), 1, 15);
+  var income = Math.max(0, num('mi-income', 0));
+  var base = medAmount(year, n);
+
+  set('mi-label', year + '년 ' + n + '인 가구 기준 중위소득 100% (월)');
+  set('mi-out', fmt(base) + '원');
+  set('mi-sub', '연 ' + fmt(base * 12) + '원 · 8인 이상은 7인 금액 ' + fmt(MED[year].arr[7]) + '원 + 1명당 ' + fmt(MED[year].inc) + '원');
+  set('mi-yearly', fmt(base * 12) + '원');
+  set('mi-32', fmt(Math.floor(base * 0.32)) + '원');
+  set('mi-40', fmt(Math.floor(base * 0.40)) + '원');
+  set('mi-50', fmt(Math.floor(base * 0.50)) + '원');
+
+  var tbody = document.querySelector('#mi-table tbody');
+  var html = '';
+  PCTS.forEach(function (p) {
+    var v = Math.floor(base * p / 100);
+    var lab = (PLABEL[p] || '사업별') + ' · ' + p + '%';
+    html += '<tr' + (p === 100 ? ' class="hl"' : '') + '><td class="l">' + lab + '</td><td>' + fmt(v) + '원</td><td>' + fmt(v * 12) + '원</td></tr>';
+  });
+  tbody.innerHTML = html;
+
+  var j = document.getElementById('mi-judge');
+  if (income > 0) {
+    var ratio = income / base * 100;
+    var tags = [];
+    if (ratio <= 32) tags.push('생계급여(32%)');
+    if (ratio <= 40) tags.push('의료급여(40%)');
+    if (ratio <= 48) tags.push('주거급여(48%)');
+    if (ratio <= 50) tags.push('교육급여(50%)');
+    if (ratio <= 60) tags.push('국민취업지원제도(60% 이하)');
+    if (ratio <= 100) tags.push('중위 100% 이하 사업');
+    j.innerHTML = '<strong>내 월 소득 ' + fmt(income) + '원은 ' + year + '년 ' + n + '인 가구 기준 중위소득의 ' + (Math.round(ratio * 10) / 10) + '%입니다.</strong>' +
+      (tags.length ? ' 월 소득만 기준으로 보면 ' + tags.join(', ') + ' 범위에 들어갑니다. ' : ' 월 소득만 기준으로는 어느 비율 기준에도 들지 않습니다. ') +
+      '다만 실제 자격은 재산을 반영한 소득인정액과 사업별 기준으로 달라집니다.';
+  } else {
+    j.innerHTML = '내 소득을 넣으면 기준 중위소득의 몇 %인지, 어느 사업 기준에 들어가는지 판정합니다.';
+  }
+}
+on(['mi-year','mi-size','mi-income'], calcMi);
+
+})();
+</script>
+</body>
+</html>
