@@ -183,8 +183,8 @@
   </div>
   <div class="field">
     <label for="jc-rent">기존 월세</label>
-    <div class="input-wrap"><input id="jc-rent" type="number" inputmode="numeric" min="0" step="10000" value="0"><span class="unit">원</span></div>
-    <p class="help">전세는 0원</p>
+    <div class="input-wrap"><input id="jc-rent" type="number" inputmode="numeric" min="0" step="10000" value="500000"><span class="unit">원</span></div>
+    <p class="help">전세는 0원. 예: 월세 50만 원 → 500000</p>
   </div>
 </div>
 <div class="field">
@@ -221,7 +221,7 @@
 </div>
 <div class="result-sub">
   <div><span>보증금 증가분</span><strong id="jc-inc-b">0원</strong></div>
-  <div><span>월세 감소분</span><strong id="jc-dec-b">0원</strong></div>
+  <div><span>월세 감소분 (기존−변경)</span><strong id="jc-dec-b">0원</strong></div>
   <div><span>적용 전환율</span><strong id="jc-rate-b">5.25%</strong></div>
   <div><span>변경 후 환산보증금</span><strong id="jc-conv-b">0원</strong></div>
 </div>
@@ -407,7 +407,7 @@ function calcJc() {
   set('jc-out-b', fmt(bDep) + '원');
   set('jc-sub-b', '월세 ' + fmt(r0) + '원 → ' + fmt(newR) + '원 (' + (diffR >= 0 ? '감소 ' : '증가 ') + fmt(Math.abs(diffR)) + '원) · 보증금 ' + fmt(d0) + '원 → ' + fmt(bDep) + '원');
   set('jc-inc-b', (bInc >= 0 ? '+' : '') + fmt(bInc) + '원');
-  set('jc-dec-b', fmt(diffR) + '원');
+  set('jc-dec-b', (diffR >= 0 ? '+' : '') + fmt(diffR) + '원');
   set('jc-rate-b', (Math.round(rate * 100) / 100) + '%');
   set('jc-conv-b', fmt(bDep + (rate > 0 ? newR * 12 / (rate / 100) : 0)) + '원');
 
@@ -418,12 +418,15 @@ function calcJc() {
   set('jc-per100', fmt(100000000 * rate / 100) + '원 (' + fmt(100000000 * rate / 100 / 12) + '원/월)');
 
   var w = document.getElementById('jc-warn');
-  if (diffD < 0) {
-    w.innerHTML = '<strong>변경 후 보증금이 기존보다 큽니다.</strong> 보증금을 늘리는 경우는 월세가 줄어드는 방향이라 ① 결과의 월세가 기존보다 낮게 나옵니다. 늘어난 보증금의 월세 환산액은 ②에 월세를 넣어 확인하세요.';
-  } else if (rawNewR < 0) {
-    w.innerHTML = '<strong>월세가 0원 아래로 내려갑니다.</strong> 기존 월세보다 보증금을 더 줄일 수 없어 0원으로 처리했습니다. 보증금을 낮추는 만큼 월세가 올라가는 구조입니다.';
-  } else {
+  var msgs = [];
+  if (diffD < 0) msgs.push('①은 <strong>변경 후 보증금이 기존보다 큽니다.</strong> 보증금을 늘리는 방향이라 월세가 내려가도록 계산되었습니다. 보증금을 늘릴 때의 조건은 ②에서 확인하세요.');
+  if (diffR < 0) msgs.push('②는 <strong>변경 후 월세가 기존보다 큽니다.</strong> 월세를 늘리는 방향이라 보증금이 내려가도록 계산되었습니다. 월세를 올릴 때의 보증금은 ①에서 확인하세요.');
+  if (rawNewR < 0) msgs.push('①에서 <strong>월세가 0원 아래로 내려갑니다.</strong> 기존 월세보다 보증금을 더 줄일 수 없어 0원으로 처리했습니다.');
+  if (rawNewD < 0) msgs.push('②에서 <strong>보증금이 0원 아래로 내려갑니다.</strong> 기존 월세보다 월세를 더 올릴 수 없어 0원으로 처리했습니다.');
+  if (!msgs.length) {
     w.innerHTML = '<strong>법정 상한이지 정답이 아닙니다.</strong> 주택임대차보호법은 보증금을 월세로 바꿀 때 적용할 수 있는 최대 비율을 정한 것입니다. 실제 월세는 시세와 합의로 정해지며, 전세보증금 미반환 위험이 있으면 전입신고·확정일자와 HUG 전세보증금반환보증 가입 가능 여부를 먼저 확인하세요.';
+  } else {
+    w.innerHTML = msgs.join('<br>');
   }
 }
 on(['jc-base','jc-deposit','jc-rent','jc-new-deposit','jc-new-rent'], calcJc);
